@@ -9,7 +9,8 @@ namespace AdventureWorks.Models;
 /// Lookup table containing standard ISO currencies.
 /// </summary>
 [ExcludeFromCodeCoverage(Justification = "This is a test model and not part of the production code")]
-public partial record Currency{
+public partial record Currency
+{
     /// <summary>
     /// The ISO code for the Currency.
     /// </summary>

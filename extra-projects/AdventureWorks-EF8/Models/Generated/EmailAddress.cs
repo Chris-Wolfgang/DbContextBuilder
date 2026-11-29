@@ -9,7 +9,8 @@ namespace AdventureWorks.Models;
 /// Where to send a person email.
 /// </summary>
 [ExcludeFromCodeCoverage(Justification = "This is a test model and not part of the production code")]
-public partial record EmailAddress{
+public partial record EmailAddress
+{
     /// <summary>
     /// Primary key. Person associated with this email address.  Foreign key to Person.BusinessEntityID
     /// </summary>

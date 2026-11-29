@@ -9,7 +9,8 @@ namespace AdventureWorks.Models;
 /// Product inventory and manufacturing locations.
 /// </summary>
 [ExcludeFromCodeCoverage(Justification = "This is a test model and not part of the production code")]
-public partial record Location{
+public partial record Location
+{
     /// <summary>
     /// Primary key for Location records.
     /// </summary>

@@ -9,7 +9,8 @@ namespace AdventureWorks.Models;
 /// Manufacturing work orders.
 /// </summary>
 [ExcludeFromCodeCoverage(Justification = "This is a test model and not part of the production code")]
-public partial record WorkOrder{
+public partial record WorkOrder
+{
     /// <summary>
     /// Primary key for WorkOrder records.
     /// </summary>

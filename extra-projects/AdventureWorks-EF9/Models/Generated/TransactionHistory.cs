@@ -9,7 +9,8 @@ namespace AdventureWorks.Models;
 /// Record of each purchase order, sales order, or work order transaction year to date.
 /// </summary>
 [ExcludeFromCodeCoverage(Justification = "This is a test model and not part of the production code")]
-public partial record TransactionHistory{
+public partial record TransactionHistory
+{
     /// <summary>
     /// Primary key for TransactionHistory records.
     /// </summary>
