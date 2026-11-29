@@ -9,7 +9,8 @@ namespace AdventureWorks.Models;
 /// Changes in the list price of a product over time.
 /// </summary>
 [ExcludeFromCodeCoverage(Justification = "This is a test model and not part of the production code")]
-public partial record ProductListPriceHistory{
+public partial record ProductListPriceHistory
+{
     /// <summary>
     /// Product identification number. Foreign key to Product.ProductID
     /// </summary>

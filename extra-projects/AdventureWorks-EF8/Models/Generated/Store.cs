@@ -9,7 +9,8 @@ namespace AdventureWorks.Models;
 /// Customers (resellers) of Adventure Works products.
 /// </summary>
 [ExcludeFromCodeCoverage(Justification = "This is a test model and not part of the production code")]
-public partial record Store{
+public partial record Store
+{
     /// <summary>
     /// Primary key. Foreign key to Customer.BusinessEntityID.
     /// </summary>

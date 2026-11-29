@@ -6,7 +6,8 @@ using System.Diagnostics.CodeAnalysis;
 namespace AdventureWorks.Models;
 
 [ExcludeFromCodeCoverage(Justification = "This is a test model and not part of the production code")]
-public partial record VJobCandidateEducation{
+public partial record VJobCandidateEducation
+{
     public int JobCandidateId { get; set; }
 
     public string EduLevel { get; set; }

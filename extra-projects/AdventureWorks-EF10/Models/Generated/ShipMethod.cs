@@ -9,7 +9,8 @@ namespace AdventureWorks.Models;
 /// Shipping company lookup table.
 /// </summary>
 [ExcludeFromCodeCoverage(Justification = "This is a test model and not part of the production code")]
-public partial record ShipMethod{
+public partial record ShipMethod
+{
     /// <summary>
     /// Primary key for ShipMethod records.
     /// </summary>
