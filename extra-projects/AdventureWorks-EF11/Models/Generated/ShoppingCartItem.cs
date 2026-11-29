@@ -9,7 +9,8 @@ namespace AdventureWorks.Models;
 /// Contains online customer orders until the order is submitted or cancelled.
 /// </summary>
 [ExcludeFromCodeCoverage(Justification = "This is a test model and not part of the production code")]
-public partial record ShoppingCartItem{
+public partial record ShoppingCartItem
+{
     /// <summary>
     /// Primary key for ShoppingCartItem records.
     /// </summary>

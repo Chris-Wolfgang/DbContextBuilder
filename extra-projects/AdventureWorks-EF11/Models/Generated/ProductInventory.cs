@@ -9,7 +9,8 @@ namespace AdventureWorks.Models;
 /// Product inventory information.
 /// </summary>
 [ExcludeFromCodeCoverage(Justification = "This is a test model and not part of the production code")]
-public partial record ProductInventory{
+public partial record ProductInventory
+{
     /// <summary>
     /// Product identification number. Foreign key to Product.ProductID.
     /// </summary>
