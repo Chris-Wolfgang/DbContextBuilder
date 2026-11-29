@@ -9,7 +9,8 @@ namespace AdventureWorks.Models;
 /// Sales performance tracking.
 /// </summary>
 [ExcludeFromCodeCoverage(Justification = "This is a test model and not part of the production code")]
-public partial record SalesPersonQuotaHistory{
+public partial record SalesPersonQuotaHistory
+{
     /// <summary>
     /// Sales person identification number. Foreign key to SalesPerson.BusinessEntityID.
     /// </summary>

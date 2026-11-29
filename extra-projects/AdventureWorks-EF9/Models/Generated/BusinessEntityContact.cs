@@ -9,7 +9,8 @@ namespace AdventureWorks.Models;
 /// Cross-reference table mapping stores, vendors, and employees to people
 /// </summary>
 [ExcludeFromCodeCoverage(Justification = "This is a test model and not part of the production code")]
-public partial record BusinessEntityContact{
+public partial record BusinessEntityContact
+{
     /// <summary>
     /// Primary key. Foreign key to BusinessEntity.BusinessEntityID.
     /// </summary>

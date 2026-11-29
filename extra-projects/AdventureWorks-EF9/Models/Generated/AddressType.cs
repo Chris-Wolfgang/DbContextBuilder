@@ -9,7 +9,8 @@ namespace AdventureWorks.Models;
 /// Types of addresses stored in the Address table. 
 /// </summary>
 [ExcludeFromCodeCoverage(Justification = "This is a test model and not part of the production code")]
-public partial record AddressType{
+public partial record AddressType
+{
     /// <summary>
     /// Primary key for AddressType records.
     /// </summary>

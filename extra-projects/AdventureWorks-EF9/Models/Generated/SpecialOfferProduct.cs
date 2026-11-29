@@ -9,7 +9,8 @@ namespace AdventureWorks.Models;
 /// Cross-reference table mapping products to special offer discounts.
 /// </summary>
 [ExcludeFromCodeCoverage(Justification = "This is a test model and not part of the production code")]
-public partial record SpecialOfferProduct{
+public partial record SpecialOfferProduct
+{
     /// <summary>
     /// Primary key for SpecialOfferProduct records.
     /// </summary>

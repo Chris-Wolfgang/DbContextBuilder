@@ -9,7 +9,8 @@ namespace AdventureWorks.Models;
 /// Street address information for customers, employees, and vendors.
 /// </summary>
 [ExcludeFromCodeCoverage(Justification = "This is a test model and not part of the production code")]
-public partial record Address{
+public partial record Address
+{
     /// <summary>
     /// Primary key for Address records.
     /// </summary>
