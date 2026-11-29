@@ -9,7 +9,8 @@ namespace AdventureWorks.Models;
 /// General sales order information.
 /// </summary>
 [ExcludeFromCodeCoverage(Justification = "This is a test model and not part of the production code")]
-public partial record SalesOrderHeader{
+public partial record SalesOrderHeader
+{
     /// <summary>
     /// Primary key.
     /// </summary>

@@ -9,7 +9,8 @@ namespace AdventureWorks.Models;
 /// Work order details.
 /// </summary>
 [ExcludeFromCodeCoverage(Justification = "This is a test model and not part of the production code")]
-public partial record WorkOrderRouting{
+public partial record WorkOrderRouting
+{
     /// <summary>
     /// Primary key. Foreign key to WorkOrder.WorkOrderID.
     /// </summary>

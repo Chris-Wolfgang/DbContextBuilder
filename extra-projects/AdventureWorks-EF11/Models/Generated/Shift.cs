@@ -9,7 +9,8 @@ namespace AdventureWorks.Models;
 /// Work shift lookup table.
 /// </summary>
 [ExcludeFromCodeCoverage(Justification = "This is a test model and not part of the production code")]
-public partial record Shift{
+public partial record Shift
+{
     /// <summary>
     /// Primary key for Shift records.
     /// </summary>
