@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795223735643,
+  "lastUpdate": 1795965958077,
   "repoUrl": "https://github.com/Chris-Wolfgang/DbContextBuilder",
   "entries": {
     "BenchmarkDotNet": [
@@ -3378,6 +3378,120 @@ window.BENCHMARK_DATA = {
             "value": 7662097.4375,
             "unit": "ns",
             "range": "± 1797703.156326894"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "210299580+Chris-Wolfgang@users.noreply.github.com",
+            "name": "Chris Wolfgang",
+            "username": "Chris-Wolfgang"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "5fcf97695058ad20fefada71675e2d66bcbbdb1f",
+          "message": "feat: add the Wolfgang.DbContextBuilder-Core-EF11 package and bind the net11.0 slots to it (#820, part 1) (#821)\n\n* feat: add the Wolfgang.DbContextBuilder-Core-EF11 package and bind the net11.0 slots to it (#820)\n\n- src/Wolfgang.DbContextBuilder-Core-EF11: net11.0, EF Core / InMemory / Sqlite\n  pinned [11.0.0,12.0.0), EF_CORE_11 and EF_CORE_11_OR_GREATER, the same shared-source\n  links as EF10. Every API entry is in PublicAPI.Unshipped.txt (nothing shipped yet),\n  and package validation runs without a baseline until the first release.\n- tests/Wolfgang.DbContextBuilder-Core.Tests.Unit-EF11 and extra-projects/AdventureWorks-EF11\n  (a copy of the EF Core 10 scaffold; SCAFFOLDING.md says why). -Core grants the new\n  test assembly InternalsVisibleTo like the other wrappers.\n- AutoFixture and Bogus: the net11.0 build references -Core-EF11 instead of -Core-EF10;\n  the AutoFixture tests' net11.0 slot uses AdventureWorks-EF11 and the EF_CORE_11 constants.\n- The three new single-TFM csproj files use <TargetFrameworks> (plural): DevSkim\n  DS450000 reads <TargetFramework>net11 as .NET Framework 1.1.\n- slnx, README, docfx pages, examples, copilot-instructions, ADR-0001, SECURITY.md and\n  the compile-link-parity help text name EF11; changelog fragments updated and added.\n\n-Core-EF10 stays on EF Core 10, pinned [10.0.12,11.0.0).\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n* style(adventureworks-ef11): put each record's opening brace on its own line (#820)\n\nThe copied EF10 scaffold had \"public partial record X{\" in 89 entity\nfiles. Allman style, per review on #821.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n---------\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-11-29T10:23:16-05:00",
+          "tree_id": "93b71ca67b356195fb8920794c9f451e2d5adf52",
+          "url": "https://github.com/Chris-Wolfgang/DbContextBuilder/commit/5fcf97695058ad20fefada71675e2d66bcbbdb1f"
+        },
+        "date": 1795965956248,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "Wolfgang.DbContextBuilderCore.Benchmarks.BuildAsyncBenchmarks.InMemory_NoSeed(SeedCount: 1)",
+            "value": 25635.60724894206,
+            "unit": "ns",
+            "range": "± 185.37599848422786"
+          },
+          {
+            "name": "Wolfgang.DbContextBuilderCore.Benchmarks.BuildAsyncBenchmarks.InMemory_SeedWith(SeedCount: 1)",
+            "value": 37704.57777913412,
+            "unit": "ns",
+            "range": "± 1826.231193870882"
+          },
+          {
+            "name": "Wolfgang.DbContextBuilderCore.Benchmarks.BuildAsyncBenchmarks.InMemory_SeedWithRandom(SeedCount: 1)",
+            "value": 232253.6267903646,
+            "unit": "ns",
+            "range": "± 13709.344210671721"
+          },
+          {
+            "name": "Wolfgang.DbContextBuilderCore.Benchmarks.BuildAsyncBenchmarks.Sqlite_SeedWith(SeedCount: 1)",
+            "value": 8138655.890625,
+            "unit": "ns",
+            "range": "± 36356.276506206625"
+          },
+          {
+            "name": "Wolfgang.DbContextBuilderCore.Benchmarks.BuildAsyncBenchmarks.InMemory_SeedWithRandom_ForeignKeys(SeedCount: 1)",
+            "value": 266478.51969401044,
+            "unit": "ns",
+            "range": "± 7344.268934432023"
+          },
+          {
+            "name": "Wolfgang.DbContextBuilderCore.Benchmarks.BuildAsyncBenchmarks.InMemory_NoSeed(SeedCount: 10)",
+            "value": 26551.952901204426,
+            "unit": "ns",
+            "range": "± 2170.7581075750845"
+          },
+          {
+            "name": "Wolfgang.DbContextBuilderCore.Benchmarks.BuildAsyncBenchmarks.InMemory_SeedWith(SeedCount: 10)",
+            "value": 62418.170572916664,
+            "unit": "ns",
+            "range": "± 4041.4831484911265"
+          },
+          {
+            "name": "Wolfgang.DbContextBuilderCore.Benchmarks.BuildAsyncBenchmarks.InMemory_SeedWithRandom(SeedCount: 10)",
+            "value": 435483.2151692708,
+            "unit": "ns",
+            "range": "± 50300.74566689194"
+          },
+          {
+            "name": "Wolfgang.DbContextBuilderCore.Benchmarks.BuildAsyncBenchmarks.Sqlite_SeedWith(SeedCount: 10)",
+            "value": 8993640.565104166,
+            "unit": "ns",
+            "range": "± 93826.26712492607"
+          },
+          {
+            "name": "Wolfgang.DbContextBuilderCore.Benchmarks.BuildAsyncBenchmarks.InMemory_SeedWithRandom_ForeignKeys(SeedCount: 10)",
+            "value": 528582.8307291666,
+            "unit": "ns",
+            "range": "± 46645.670501050314"
+          },
+          {
+            "name": "Wolfgang.DbContextBuilderCore.Benchmarks.BuildAsyncBenchmarks.InMemory_NoSeed(SeedCount: 100)",
+            "value": 26280.942596435547,
+            "unit": "ns",
+            "range": "± 316.24022190777913"
+          },
+          {
+            "name": "Wolfgang.DbContextBuilderCore.Benchmarks.BuildAsyncBenchmarks.InMemory_SeedWith(SeedCount: 100)",
+            "value": 362555.23828125,
+            "unit": "ns",
+            "range": "± 19373.72103291293"
+          },
+          {
+            "name": "Wolfgang.DbContextBuilderCore.Benchmarks.BuildAsyncBenchmarks.InMemory_SeedWithRandom(SeedCount: 100)",
+            "value": 2029156.3893229167,
+            "unit": "ns",
+            "range": "± 280155.05919926544"
+          },
+          {
+            "name": "Wolfgang.DbContextBuilderCore.Benchmarks.BuildAsyncBenchmarks.Sqlite_SeedWith(SeedCount: 100)",
+            "value": 13796808.072916666,
+            "unit": "ns",
+            "range": "± 534506.6841212183"
+          },
+          {
+            "name": "Wolfgang.DbContextBuilderCore.Benchmarks.BuildAsyncBenchmarks.InMemory_SeedWithRandom_ForeignKeys(SeedCount: 100)",
+            "value": 3579360.1640625,
+            "unit": "ns",
+            "range": "± 63336.84167902615"
           }
         ]
       }
