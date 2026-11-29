@@ -9,7 +9,8 @@ namespace AdventureWorks.Models;
 /// Manufacturing failure reasons lookup table.
 /// </summary>
 [ExcludeFromCodeCoverage(Justification = "This is a test model and not part of the production code")]
-public partial record ScrapReason{
+public partial record ScrapReason
+{
     /// <summary>
     /// Primary key for ScrapReason records.
     /// </summary>

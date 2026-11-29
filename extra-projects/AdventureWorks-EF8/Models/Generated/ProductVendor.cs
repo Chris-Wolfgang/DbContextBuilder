@@ -9,7 +9,8 @@ namespace AdventureWorks.Models;
 /// Cross-reference table mapping vendors with the products they supply.
 /// </summary>
 [ExcludeFromCodeCoverage(Justification = "This is a test model and not part of the production code")]
-public partial record ProductVendor{
+public partial record ProductVendor
+{
     /// <summary>
     /// Primary key. Foreign key to Product.ProductID.
     /// </summary>

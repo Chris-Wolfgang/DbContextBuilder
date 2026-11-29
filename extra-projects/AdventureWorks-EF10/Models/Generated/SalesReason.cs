@@ -9,7 +9,8 @@ namespace AdventureWorks.Models;
 /// Lookup table of customer purchase reasons.
 /// </summary>
 [ExcludeFromCodeCoverage(Justification = "This is a test model and not part of the production code")]
-public partial record SalesReason{
+public partial record SalesReason
+{
     /// <summary>
     /// Primary key for SalesReason records.
     /// </summary>

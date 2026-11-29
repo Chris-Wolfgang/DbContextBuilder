@@ -9,7 +9,8 @@ namespace AdventureWorks.Models;
 /// Current customer information. Also see the Person and Store tables.
 /// </summary>
 [ExcludeFromCodeCoverage(Justification = "This is a test model and not part of the production code")]
-public partial record Customer{
+public partial record Customer
+{
     /// <summary>
     /// Primary key.
     /// </summary>
