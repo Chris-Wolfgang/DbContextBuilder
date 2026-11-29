@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795358962148,
+  "lastUpdate": 1795934698339,
   "repoUrl": "https://github.com/Chris-Wolfgang/DbContextBuilder",
   "entries": {
     "Mutation score": [
@@ -345,6 +345,33 @@ window.BENCHMARK_DATA = {
           "url": "https://github.com/Chris-Wolfgang/DbContextBuilder/commit/d2bb6be07cf9efc9305efafd9d67143650e27103"
         },
         "date": 1795358961258,
+        "tool": "customBiggerIsBetter",
+        "benches": [
+          {
+            "name": "Mutation score",
+            "value": 97.36,
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Chris Wolfgang",
+            "username": "Chris-Wolfgang",
+            "email": "210299580+Chris-Wolfgang@users.noreply.github.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "c2d93c3adb4d67d5cdabba1ea46109023a807e7a",
+          "message": "chore: protected config for the Core-EF11 package (#820, part 0) (#823)\n\n* chore: protected config for the Core-EF11 package (#820)\n\nProtected files only, split out of #821 (the Protected Files Guard rejects them\nalongside the package):\n- license-audit: allow SPDX \"blessing\" and override SQLite 3.53.4 to it. EF Core 11\n  Sqlite brings SQLitePCLRaw 3.x, which depends on the SQLite package; its licence is\n  a file reading \"SQLite is Public Domain\" (sqlite.org/copyright.html), which\n  nuget-license cannot map.\n- extra-projects/AdventureWorks-EF11: the scaffolder-noise DotSettings and the\n  Models/Generated/.editorconfig, copied unchanged from AdventureWorks-EF10.\n- scripts/compile-link-parity.ps1: help text names EF6..EF11 (comment only).\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n* chore(inspectcode): DotSettings for the Core.Tests.Unit-EF11 link wrapper (#820, #824)\n\nThe same per-project file #826 adds to Core.Tests.Unit and its EF7-EF10 wrappers:\nthe EF11 wrapper compiles the same test models, so it needs the same\nUnusedAutoPropertyAccessor exclusion.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n* ci(compile-link-parity): skip a wrapper folder that has no project yet (#820)\n\n#823 lands tests/...Core.Tests.Unit-EF11/*.csproj.DotSettings before #821\nadds the project, and the script threw 'No .csproj in ...' on that folder\n(Stage 2, run 45953762186). Skip a folder with no .csproj and no tracked .cs\nfiles, with a warning; a folder with .cs files and no .csproj still fails.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n* chore: move the Core.Tests.Unit-EF11 DotSettings out of the protected-config PR (#820)\n\nThe tests/...Tests.Unit-EF11 folder held only this file, so main's\ncompile-link-parity script (which CI runs) failed with \"No .csproj\" on\nStage 2 Windows. The file comes back in its own protected-only PR stacked\non #821, once the wrapper project exists.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n---------\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-11-29T03:42:14Z",
+          "url": "https://github.com/Chris-Wolfgang/DbContextBuilder/commit/c2d93c3adb4d67d5cdabba1ea46109023a807e7a"
+        },
+        "date": 1795934697209,
         "tool": "customBiggerIsBetter",
         "benches": [
           {
