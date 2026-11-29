@@ -9,7 +9,8 @@ namespace AdventureWorks.Models;
 /// Individual products associated with a specific purchase order. See PurchaseOrderHeader.
 /// </summary>
 [ExcludeFromCodeCoverage(Justification = "This is a test model and not part of the production code")]
-public partial record PurchaseOrderDetail{
+public partial record PurchaseOrderDetail
+{
     /// <summary>
     /// Primary key. Foreign key to PurchaseOrderHeader.PurchaseOrderID.
     /// </summary>

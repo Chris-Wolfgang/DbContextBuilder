@@ -9,7 +9,8 @@ namespace AdventureWorks.Models;
 /// Cross-reference table mapping products and product photos.
 /// </summary>
 [ExcludeFromCodeCoverage(Justification = "This is a test model and not part of the production code")]
-public partial record ProductProductPhoto{
+public partial record ProductProductPhoto
+{
     /// <summary>
     /// Product identification number. Foreign key to Product.ProductID.
     /// </summary>

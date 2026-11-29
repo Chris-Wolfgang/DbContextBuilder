@@ -9,7 +9,8 @@ namespace AdventureWorks.Models;
 /// Customer reviews of products they have purchased.
 /// </summary>
 [ExcludeFromCodeCoverage(Justification = "This is a test model and not part of the production code")]
-public partial record ProductReview{
+public partial record ProductReview
+{
     /// <summary>
     /// Primary key for ProductReview records.
     /// </summary>

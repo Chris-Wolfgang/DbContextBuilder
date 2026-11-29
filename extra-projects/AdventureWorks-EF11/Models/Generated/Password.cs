@@ -9,7 +9,8 @@ namespace AdventureWorks.Models;
 /// One way hashed authentication information
 /// </summary>
 [ExcludeFromCodeCoverage(Justification = "This is a test model and not part of the production code")]
-public partial record Password{
+public partial record Password
+{
     public int BusinessEntityId { get; set; }
 
     /// <summary>
