@@ -9,7 +9,8 @@ namespace AdventureWorks.Models;
 /// Current version number of the AdventureWorks 2016 sample database. 
 /// </summary>
 [ExcludeFromCodeCoverage(Justification = "This is a test model and not part of the production code")]
-public partial record AwbuildVersion{
+public partial record AwbuildVersion
+{
     /// <summary>
     /// Primary key for AWBuildVersion records.
     /// </summary>

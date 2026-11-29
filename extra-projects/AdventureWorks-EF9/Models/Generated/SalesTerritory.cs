@@ -9,7 +9,8 @@ namespace AdventureWorks.Models;
 /// Sales territory lookup table.
 /// </summary>
 [ExcludeFromCodeCoverage(Justification = "This is a test model and not part of the production code")]
-public partial record SalesTerritory{
+public partial record SalesTerritory
+{
     /// <summary>
     /// Primary key for SalesTerritory records.
     /// </summary>

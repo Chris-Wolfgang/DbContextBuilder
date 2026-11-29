@@ -9,7 +9,8 @@ namespace AdventureWorks.Models;
 /// Résumés submitted to Human Resources by job applicants.
 /// </summary>
 [ExcludeFromCodeCoverage(Justification = "This is a test model and not part of the production code")]
-public partial record JobCandidate{
+public partial record JobCandidate
+{
     /// <summary>
     /// Primary key for JobCandidate records.
     /// </summary>

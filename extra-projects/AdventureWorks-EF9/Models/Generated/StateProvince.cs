@@ -9,7 +9,8 @@ namespace AdventureWorks.Models;
 /// State and province lookup table.
 /// </summary>
 [ExcludeFromCodeCoverage(Justification = "This is a test model and not part of the production code")]
-public partial record StateProvince{
+public partial record StateProvince
+{
     /// <summary>
     /// Primary key for StateProvince records.
     /// </summary>

@@ -9,7 +9,8 @@ namespace AdventureWorks.Models;
 /// Bicycle assembly diagrams.
 /// </summary>
 [ExcludeFromCodeCoverage(Justification = "This is a test model and not part of the production code")]
-public partial record Illustration{
+public partial record Illustration
+{
     /// <summary>
     /// Primary key for Illustration records.
     /// </summary>

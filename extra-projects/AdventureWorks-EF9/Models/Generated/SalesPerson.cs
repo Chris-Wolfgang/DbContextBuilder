@@ -9,7 +9,8 @@ namespace AdventureWorks.Models;
 /// Sales representative current information.
 /// </summary>
 [ExcludeFromCodeCoverage(Justification = "This is a test model and not part of the production code")]
-public partial record SalesPerson{
+public partial record SalesPerson
+{
     /// <summary>
     /// Primary key for SalesPerson records. Foreign key to Employee.BusinessEntityID
     /// </summary>

@@ -6,7 +6,8 @@ using System.Diagnostics.CodeAnalysis;
 namespace AdventureWorks.Models;
 
 [ExcludeFromCodeCoverage(Justification = "This is a test model and not part of the production code")]
-public partial record VStateProvinceCountryRegion{
+public partial record VStateProvinceCountryRegion
+{
     public int StateProvinceId { get; set; }
 
     public string StateProvinceCode { get; set; }

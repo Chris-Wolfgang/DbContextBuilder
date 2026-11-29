@@ -9,7 +9,8 @@ namespace AdventureWorks.Models;
 /// Tax rate lookup table.
 /// </summary>
 [ExcludeFromCodeCoverage(Justification = "This is a test model and not part of the production code")]
-public partial record SalesTaxRate{
+public partial record SalesTaxRate
+{
     /// <summary>
     /// Primary key for SalesTaxRate records.
     /// </summary>

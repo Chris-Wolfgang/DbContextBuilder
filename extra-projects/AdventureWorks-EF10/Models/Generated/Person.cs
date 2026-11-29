@@ -9,7 +9,8 @@ namespace AdventureWorks.Models;
 /// Human beings involved with AdventureWorks: employees, customer contacts, and vendor contacts.
 /// </summary>
 [ExcludeFromCodeCoverage(Justification = "This is a test model and not part of the production code")]
-public partial record Person{
+public partial record Person
+{
     /// <summary>
     /// Primary key for Person records.
     /// </summary>

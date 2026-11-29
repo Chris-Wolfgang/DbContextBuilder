@@ -9,7 +9,8 @@ namespace AdventureWorks.Models;
 /// General purchase order information. See PurchaseOrderDetail.
 /// </summary>
 [ExcludeFromCodeCoverage(Justification = "This is a test model and not part of the production code")]
-public partial record PurchaseOrderHeader{
+public partial record PurchaseOrderHeader
+{
     /// <summary>
     /// Primary key.
     /// </summary>
