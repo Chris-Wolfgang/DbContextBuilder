@@ -9,7 +9,8 @@ namespace AdventureWorks.Models;
 /// Cross-reference table mapping people to their credit card information in the CreditCard table. 
 /// </summary>
 [ExcludeFromCodeCoverage(Justification = "This is a test model and not part of the production code")]
-public partial record PersonCreditCard{
+public partial record PersonCreditCard
+{
     /// <summary>
     /// Business entity identification number. Foreign key to Person.BusinessEntityID.
     /// </summary>

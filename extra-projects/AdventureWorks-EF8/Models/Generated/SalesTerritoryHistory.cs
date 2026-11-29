@@ -9,7 +9,8 @@ namespace AdventureWorks.Models;
 /// Sales representative transfers to other sales territories.
 /// </summary>
 [ExcludeFromCodeCoverage(Justification = "This is a test model and not part of the production code")]
-public partial record SalesTerritoryHistory{
+public partial record SalesTerritoryHistory
+{
     /// <summary>
     /// Primary key. The sales rep.  Foreign key to SalesPerson.BusinessEntityID.
     /// </summary>
