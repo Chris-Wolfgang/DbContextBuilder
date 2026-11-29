@@ -9,7 +9,8 @@ namespace AdventureWorks.Models;
 /// Audit table tracking all DDL changes made to the AdventureWorks database. Data is captured by the database trigger ddlDatabaseTriggerLog.
 /// </summary>
 [ExcludeFromCodeCoverage(Justification = "This is a test model and not part of the production code")]
-public partial record DatabaseLog{
+public partial record DatabaseLog
+{
     /// <summary>
     /// Primary key for DatabaseLog records.
     /// </summary>

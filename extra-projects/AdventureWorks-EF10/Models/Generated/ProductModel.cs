@@ -9,7 +9,8 @@ namespace AdventureWorks.Models;
 /// Product model classification.
 /// </summary>
 [ExcludeFromCodeCoverage(Justification = "This is a test model and not part of the production code")]
-public partial record ProductModel{
+public partial record ProductModel
+{
     /// <summary>
     /// Primary key for ProductModel records.
     /// </summary>

@@ -9,7 +9,8 @@ namespace AdventureWorks.Models;
 /// Employee department transfers.
 /// </summary>
 [ExcludeFromCodeCoverage(Justification = "This is a test model and not part of the production code")]
-public partial record EmployeeDepartmentHistory{
+public partial record EmployeeDepartmentHistory
+{
     /// <summary>
     /// Employee identification number. Foreign key to Employee.BusinessEntityID.
     /// </summary>
