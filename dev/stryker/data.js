@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795934698339,
+  "lastUpdate": 1796539875750,
   "repoUrl": "https://github.com/Chris-Wolfgang/DbContextBuilder",
   "entries": {
     "Mutation score": [
@@ -372,6 +372,33 @@ window.BENCHMARK_DATA = {
           "url": "https://github.com/Chris-Wolfgang/DbContextBuilder/commit/c2d93c3adb4d67d5cdabba1ea46109023a807e7a"
         },
         "date": 1795934697209,
+        "tool": "customBiggerIsBetter",
+        "benches": [
+          {
+            "name": "Mutation score",
+            "value": 97.36,
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Chris Wolfgang",
+            "username": "Chris-Wolfgang",
+            "email": "210299580+Chris-Wolfgang@users.noreply.github.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "9c9275cbf4fd11453fc29aee7bc9f83eb0452338",
+          "message": "build(deps): bump the net8.0+ xunit.runner.visualstudio refs to 4.0.1 (#833)\n\n* build(deps): bump the net8.0+ xunit.runner.visualstudio refs to 4.0.1\n\nDependabot cannot offer this bump because it checks the runner version against every framework in the project, and the .NET Framework targets block 3.x/4.x.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n* build(deps): bump the remaining net8.0+ xunit.runner.visualstudio refs to 4.0.1\n\nThe detector missed the EF7, AutoFixture and Bogus test projects' modern-slot refs, so the PR left them on 3.0.1.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n* ci: re-trigger PR checks (pull_request event lost in the 2026-12-02 GitHub Actions outage)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n---------\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-03T01:41:14Z",
+          "url": "https://github.com/Chris-Wolfgang/DbContextBuilder/commit/9c9275cbf4fd11453fc29aee7bc9f83eb0452338"
+        },
+        "date": 1796539874690,
         "tool": "customBiggerIsBetter",
         "benches": [
           {
