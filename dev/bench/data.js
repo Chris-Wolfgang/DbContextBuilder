@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796615312386,
+  "lastUpdate": 1796666150482,
   "repoUrl": "https://github.com/Chris-Wolfgang/DbContextBuilder",
   "entries": {
     "BenchmarkDotNet": [
@@ -3606,6 +3606,120 @@ window.BENCHMARK_DATA = {
             "value": 2762490.25,
             "unit": "ns",
             "range": "± 107006.72866957235"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "210299580+Chris-Wolfgang@users.noreply.github.com",
+            "name": "Chris Wolfgang",
+            "username": "Chris-Wolfgang"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "bc9cb5786f1df6f8c8aa3bfe9ff1045d3c974ec1",
+          "message": "Release v0.10.0 — Core-EF11 package for EF Core 11, builder and seeding fixes (#837)\n\n* release: v0.10.0\n\nBump src/Version.props (the single lockstep version for every packable src\nproject) 0.9.0 -> 0.10.0. MINOR per the 0.x policy (last tag v0.9.0); the\ncycle also adds new public surface (the Wolfgang.DbContextBuilder-Core-EF11\npackage and net11.0 builds). Assemble 22 changelog fragments into the\n[0.10.0] section, fix the compare-link footer, and fold the Core-EF11\nPublicAPI.Unshipped.txt entries into its PublicAPI.Shipped.txt.\nAssemblyVersion (1.0.0.0 pin) and PackageValidationBaselineVersion are untouched.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n* ci: re-run checks with the no-changelog label\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\n\n---------\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-07T12:51:57-05:00",
+          "tree_id": "5373e161bbb38bbc92d4ace00a503210b0bcd292",
+          "url": "https://github.com/Chris-Wolfgang/DbContextBuilder/commit/bc9cb5786f1df6f8c8aa3bfe9ff1045d3c974ec1"
+        },
+        "date": 1796666149049,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "Wolfgang.DbContextBuilderCore.Benchmarks.BuildAsyncBenchmarks.InMemory_NoSeed(SeedCount: 1)",
+            "value": 18280.469126383465,
+            "unit": "ns",
+            "range": "± 442.08382059739256"
+          },
+          {
+            "name": "Wolfgang.DbContextBuilderCore.Benchmarks.BuildAsyncBenchmarks.InMemory_SeedWith(SeedCount: 1)",
+            "value": 25083.38335164388,
+            "unit": "ns",
+            "range": "± 181.79546074300842"
+          },
+          {
+            "name": "Wolfgang.DbContextBuilderCore.Benchmarks.BuildAsyncBenchmarks.InMemory_SeedWithRandom(SeedCount: 1)",
+            "value": 88071.51171875,
+            "unit": "ns",
+            "range": "± 15007.612246496836"
+          },
+          {
+            "name": "Wolfgang.DbContextBuilderCore.Benchmarks.BuildAsyncBenchmarks.Sqlite_SeedWith(SeedCount: 1)",
+            "value": 6734513.444010417,
+            "unit": "ns",
+            "range": "± 114389.5119972215"
+          },
+          {
+            "name": "Wolfgang.DbContextBuilderCore.Benchmarks.BuildAsyncBenchmarks.InMemory_SeedWithRandom_ForeignKeys(SeedCount: 1)",
+            "value": 239031.8466796875,
+            "unit": "ns",
+            "range": "± 30703.472580744638"
+          },
+          {
+            "name": "Wolfgang.DbContextBuilderCore.Benchmarks.BuildAsyncBenchmarks.InMemory_NoSeed(SeedCount: 10)",
+            "value": 18470.80823771159,
+            "unit": "ns",
+            "range": "± 135.73820485915812"
+          },
+          {
+            "name": "Wolfgang.DbContextBuilderCore.Benchmarks.BuildAsyncBenchmarks.InMemory_SeedWith(SeedCount: 10)",
+            "value": 48107.5791015625,
+            "unit": "ns",
+            "range": "± 3397.6828355117736"
+          },
+          {
+            "name": "Wolfgang.DbContextBuilderCore.Benchmarks.BuildAsyncBenchmarks.InMemory_SeedWithRandom(SeedCount: 10)",
+            "value": 206848.248046875,
+            "unit": "ns",
+            "range": "± 17350.29954460093"
+          },
+          {
+            "name": "Wolfgang.DbContextBuilderCore.Benchmarks.BuildAsyncBenchmarks.Sqlite_SeedWith(SeedCount: 10)",
+            "value": 6965587.494791667,
+            "unit": "ns",
+            "range": "± 236069.77192210392"
+          },
+          {
+            "name": "Wolfgang.DbContextBuilderCore.Benchmarks.BuildAsyncBenchmarks.InMemory_SeedWithRandom_ForeignKeys(SeedCount: 10)",
+            "value": 431640.4895833333,
+            "unit": "ns",
+            "range": "± 55998.13061415468"
+          },
+          {
+            "name": "Wolfgang.DbContextBuilderCore.Benchmarks.BuildAsyncBenchmarks.InMemory_NoSeed(SeedCount: 100)",
+            "value": 18783.32517496745,
+            "unit": "ns",
+            "range": "± 378.8667680527717"
+          },
+          {
+            "name": "Wolfgang.DbContextBuilderCore.Benchmarks.BuildAsyncBenchmarks.InMemory_SeedWith(SeedCount: 100)",
+            "value": 174648.22094726562,
+            "unit": "ns",
+            "range": "± 2389.2880722724067"
+          },
+          {
+            "name": "Wolfgang.DbContextBuilderCore.Benchmarks.BuildAsyncBenchmarks.InMemory_SeedWithRandom(SeedCount: 100)",
+            "value": 1354990.6223958333,
+            "unit": "ns",
+            "range": "± 112946.46660264696"
+          },
+          {
+            "name": "Wolfgang.DbContextBuilderCore.Benchmarks.BuildAsyncBenchmarks.Sqlite_SeedWith(SeedCount: 100)",
+            "value": 9606615.809895834,
+            "unit": "ns",
+            "range": "± 484918.1401291204"
+          },
+          {
+            "name": "Wolfgang.DbContextBuilderCore.Benchmarks.BuildAsyncBenchmarks.InMemory_SeedWithRandom_ForeignKeys(SeedCount: 100)",
+            "value": 3091792.6901041665,
+            "unit": "ns",
+            "range": "± 314541.24418886466"
           }
         ]
       }
