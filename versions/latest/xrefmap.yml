@@ -202,6 +202,195 @@ references:
   fullName.vb: Wolfgang.DbContextBuilderCore.Assertions.DbSetAssertions(Of TEntity).NotContain
   nameWithType: DbSetAssertions<TEntity>.NotContain
   nameWithType.vb: DbSetAssertions(Of TEntity).NotContain
+- uid: Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator
+  name: AutoFixtureRandomEntityCreator
+  href: api/Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.html
+  commentId: T:Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator
+  fullName: Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator
+  nameWithType: AutoFixtureRandomEntityCreator
+- uid: Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.#ctor
+  name: AutoFixtureRandomEntityCreator()
+  href: api/Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.html#Wolfgang_DbContextBuilderCore_AutoFixtureRandomEntityCreator__ctor
+  commentId: M:Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.#ctor
+  name.vb: New()
+  fullName: Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.AutoFixtureRandomEntityCreator()
+  fullName.vb: Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.New()
+  nameWithType: AutoFixtureRandomEntityCreator.AutoFixtureRandomEntityCreator()
+  nameWithType.vb: AutoFixtureRandomEntityCreator.New()
+- uid: Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.#ctor(AutoFixture.Fixture)
+  name: AutoFixtureRandomEntityCreator(Fixture)
+  href: api/Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.html#Wolfgang_DbContextBuilderCore_AutoFixtureRandomEntityCreator__ctor_AutoFixture_Fixture_
+  commentId: M:Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.#ctor(AutoFixture.Fixture)
+  name.vb: New(Fixture)
+  fullName: Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.AutoFixtureRandomEntityCreator(AutoFixture.Fixture)
+  fullName.vb: Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.New(AutoFixture.Fixture)
+  nameWithType: AutoFixtureRandomEntityCreator.AutoFixtureRandomEntityCreator(Fixture)
+  nameWithType.vb: AutoFixtureRandomEntityCreator.New(Fixture)
+- uid: Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.#ctor*
+  name: AutoFixtureRandomEntityCreator
+  href: api/Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.html#Wolfgang_DbContextBuilderCore_AutoFixtureRandomEntityCreator__ctor_
+  commentId: Overload:Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.AutoFixtureRandomEntityCreator
+  fullName.vb: Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.New
+  nameWithType: AutoFixtureRandomEntityCreator.AutoFixtureRandomEntityCreator
+  nameWithType.vb: AutoFixtureRandomEntityCreator.New
+- uid: Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.CreateRandomEntities*
+  name: CreateRandomEntities
+  href: api/Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.html#Wolfgang_DbContextBuilderCore_AutoFixtureRandomEntityCreator_CreateRandomEntities_
+  commentId: Overload:Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.CreateRandomEntities
+  isSpec: "True"
+  fullName: Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.CreateRandomEntities
+  nameWithType: AutoFixtureRandomEntityCreator.CreateRandomEntities
+- uid: Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.CreateRandomEntities``1(System.Int32)
+  name: CreateRandomEntities<TEntity>(int)
+  href: api/Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.html#Wolfgang_DbContextBuilderCore_AutoFixtureRandomEntityCreator_CreateRandomEntities__1_System_Int32_
+  commentId: M:Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.CreateRandomEntities``1(System.Int32)
+  name.vb: CreateRandomEntities(Of TEntity)(Integer)
+  fullName: Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.CreateRandomEntities<TEntity>(int)
+  fullName.vb: Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.CreateRandomEntities(Of TEntity)(Integer)
+  nameWithType: AutoFixtureRandomEntityCreator.CreateRandomEntities<TEntity>(int)
+  nameWithType.vb: AutoFixtureRandomEntityCreator.CreateRandomEntities(Of TEntity)(Integer)
+- uid: Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.Fixture
+  name: Fixture
+  href: api/Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.html#Wolfgang_DbContextBuilderCore_AutoFixtureRandomEntityCreator_Fixture
+  commentId: P:Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.Fixture
+  fullName: Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.Fixture
+  nameWithType: AutoFixtureRandomEntityCreator.Fixture
+- uid: Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.Fixture*
+  name: Fixture
+  href: api/Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.html#Wolfgang_DbContextBuilderCore_AutoFixtureRandomEntityCreator_Fixture_
+  commentId: Overload:Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.Fixture
+  isSpec: "True"
+  fullName: Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.Fixture
+  nameWithType: AutoFixtureRandomEntityCreator.Fixture
+- uid: Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.IgnoreVirtualMembers
+  name: AutoFixtureRandomEntityCreator.IgnoreVirtualMembers
+  href: api/Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.IgnoreVirtualMembers.html
+  commentId: T:Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.IgnoreVirtualMembers
+  fullName: Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.IgnoreVirtualMembers
+  nameWithType: AutoFixtureRandomEntityCreator.IgnoreVirtualMembers
+- uid: Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.IgnoreVirtualMembers.Create(System.Object,AutoFixture.Kernel.ISpecimenContext)
+  name: Create(object, ISpecimenContext)
+  href: api/Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.IgnoreVirtualMembers.html#Wolfgang_DbContextBuilderCore_AutoFixtureRandomEntityCreator_IgnoreVirtualMembers_Create_System_Object_AutoFixture_Kernel_ISpecimenContext_
+  commentId: M:Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.IgnoreVirtualMembers.Create(System.Object,AutoFixture.Kernel.ISpecimenContext)
+  name.vb: Create(Object, ISpecimenContext)
+  fullName: Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.IgnoreVirtualMembers.Create(object, AutoFixture.Kernel.ISpecimenContext)
+  fullName.vb: Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.IgnoreVirtualMembers.Create(Object, AutoFixture.Kernel.ISpecimenContext)
+  nameWithType: AutoFixtureRandomEntityCreator.IgnoreVirtualMembers.Create(object, ISpecimenContext)
+  nameWithType.vb: AutoFixtureRandomEntityCreator.IgnoreVirtualMembers.Create(Object, ISpecimenContext)
+- uid: Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.IgnoreVirtualMembers.Create*
+  name: Create
+  href: api/Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.IgnoreVirtualMembers.html#Wolfgang_DbContextBuilderCore_AutoFixtureRandomEntityCreator_IgnoreVirtualMembers_Create_
+  commentId: Overload:Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.IgnoreVirtualMembers.Create
+  isSpec: "True"
+  fullName: Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.IgnoreVirtualMembers.Create
+  nameWithType: AutoFixtureRandomEntityCreator.IgnoreVirtualMembers.Create
+- uid: Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.IgnoreVirtualMembersCustomization
+  name: AutoFixtureRandomEntityCreator.IgnoreVirtualMembersCustomization
+  href: api/Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.IgnoreVirtualMembersCustomization.html
+  commentId: T:Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.IgnoreVirtualMembersCustomization
+  fullName: Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.IgnoreVirtualMembersCustomization
+  nameWithType: AutoFixtureRandomEntityCreator.IgnoreVirtualMembersCustomization
+- uid: Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.IgnoreVirtualMembersCustomization.Customize(AutoFixture.IFixture)
+  name: Customize(IFixture)
+  href: api/Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.IgnoreVirtualMembersCustomization.html#Wolfgang_DbContextBuilderCore_AutoFixtureRandomEntityCreator_IgnoreVirtualMembersCustomization_Customize_AutoFixture_IFixture_
+  commentId: M:Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.IgnoreVirtualMembersCustomization.Customize(AutoFixture.IFixture)
+  fullName: Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.IgnoreVirtualMembersCustomization.Customize(AutoFixture.IFixture)
+  nameWithType: AutoFixtureRandomEntityCreator.IgnoreVirtualMembersCustomization.Customize(IFixture)
+- uid: Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.IgnoreVirtualMembersCustomization.Customize*
+  name: Customize
+  href: api/Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.IgnoreVirtualMembersCustomization.html#Wolfgang_DbContextBuilderCore_AutoFixtureRandomEntityCreator_IgnoreVirtualMembersCustomization_Customize_
+  commentId: Overload:Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.IgnoreVirtualMembersCustomization.Customize
+  isSpec: "True"
+  fullName: Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.IgnoreVirtualMembersCustomization.Customize
+  nameWithType: AutoFixtureRandomEntityCreator.IgnoreVirtualMembersCustomization.Customize
+- uid: Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.NoCircularReferencesCustomization
+  name: AutoFixtureRandomEntityCreator.NoCircularReferencesCustomization
+  href: api/Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.NoCircularReferencesCustomization.html
+  commentId: T:Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.NoCircularReferencesCustomization
+  fullName: Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.NoCircularReferencesCustomization
+  nameWithType: AutoFixtureRandomEntityCreator.NoCircularReferencesCustomization
+- uid: Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.NoCircularReferencesCustomization.Customize(AutoFixture.IFixture)
+  name: Customize(IFixture)
+  href: api/Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.NoCircularReferencesCustomization.html#Wolfgang_DbContextBuilderCore_AutoFixtureRandomEntityCreator_NoCircularReferencesCustomization_Customize_AutoFixture_IFixture_
+  commentId: M:Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.NoCircularReferencesCustomization.Customize(AutoFixture.IFixture)
+  fullName: Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.NoCircularReferencesCustomization.Customize(AutoFixture.IFixture)
+  nameWithType: AutoFixtureRandomEntityCreator.NoCircularReferencesCustomization.Customize(IFixture)
+- uid: Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.NoCircularReferencesCustomization.Customize*
+  name: Customize
+  href: api/Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.NoCircularReferencesCustomization.html#Wolfgang_DbContextBuilderCore_AutoFixtureRandomEntityCreator_NoCircularReferencesCustomization_Customize_
+  commentId: Overload:Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.NoCircularReferencesCustomization.Customize
+  isSpec: "True"
+  fullName: Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.NoCircularReferencesCustomization.Customize
+  nameWithType: AutoFixtureRandomEntityCreator.NoCircularReferencesCustomization.Customize
+- uid: Wolfgang.DbContextBuilderCore.BogusRandomEntityCreator
+  name: BogusRandomEntityCreator
+  href: api/Wolfgang.DbContextBuilderCore.BogusRandomEntityCreator.html
+  commentId: T:Wolfgang.DbContextBuilderCore.BogusRandomEntityCreator
+  fullName: Wolfgang.DbContextBuilderCore.BogusRandomEntityCreator
+  nameWithType: BogusRandomEntityCreator
+- uid: Wolfgang.DbContextBuilderCore.BogusRandomEntityCreator.CreateRandomEntities*
+  name: CreateRandomEntities
+  href: api/Wolfgang.DbContextBuilderCore.BogusRandomEntityCreator.html#Wolfgang_DbContextBuilderCore_BogusRandomEntityCreator_CreateRandomEntities_
+  commentId: Overload:Wolfgang.DbContextBuilderCore.BogusRandomEntityCreator.CreateRandomEntities
+  isSpec: "True"
+  fullName: Wolfgang.DbContextBuilderCore.BogusRandomEntityCreator.CreateRandomEntities
+  nameWithType: BogusRandomEntityCreator.CreateRandomEntities
+- uid: Wolfgang.DbContextBuilderCore.BogusRandomEntityCreator.CreateRandomEntities``1(System.Int32)
+  name: CreateRandomEntities<TEntity>(int)
+  href: api/Wolfgang.DbContextBuilderCore.BogusRandomEntityCreator.html#Wolfgang_DbContextBuilderCore_BogusRandomEntityCreator_CreateRandomEntities__1_System_Int32_
+  commentId: M:Wolfgang.DbContextBuilderCore.BogusRandomEntityCreator.CreateRandomEntities``1(System.Int32)
+  name.vb: CreateRandomEntities(Of TEntity)(Integer)
+  fullName: Wolfgang.DbContextBuilderCore.BogusRandomEntityCreator.CreateRandomEntities<TEntity>(int)
+  fullName.vb: Wolfgang.DbContextBuilderCore.BogusRandomEntityCreator.CreateRandomEntities(Of TEntity)(Integer)
+  nameWithType: BogusRandomEntityCreator.CreateRandomEntities<TEntity>(int)
+  nameWithType.vb: BogusRandomEntityCreator.CreateRandomEntities(Of TEntity)(Integer)
+- uid: Wolfgang.DbContextBuilderCore.DbContextBuilderAutoFixtureExtensions
+  name: DbContextBuilderAutoFixtureExtensions
+  href: api/Wolfgang.DbContextBuilderCore.DbContextBuilderAutoFixtureExtensions.html
+  commentId: T:Wolfgang.DbContextBuilderCore.DbContextBuilderAutoFixtureExtensions
+  fullName: Wolfgang.DbContextBuilderCore.DbContextBuilderAutoFixtureExtensions
+  nameWithType: DbContextBuilderAutoFixtureExtensions
+- uid: Wolfgang.DbContextBuilderCore.DbContextBuilderAutoFixtureExtensions.UseAutoFixture*
+  name: UseAutoFixture
+  href: api/Wolfgang.DbContextBuilderCore.DbContextBuilderAutoFixtureExtensions.html#Wolfgang_DbContextBuilderCore_DbContextBuilderAutoFixtureExtensions_UseAutoFixture_
+  commentId: Overload:Wolfgang.DbContextBuilderCore.DbContextBuilderAutoFixtureExtensions.UseAutoFixture
+  isSpec: "True"
+  fullName: Wolfgang.DbContextBuilderCore.DbContextBuilderAutoFixtureExtensions.UseAutoFixture
+  nameWithType: DbContextBuilderAutoFixtureExtensions.UseAutoFixture
+- uid: Wolfgang.DbContextBuilderCore.DbContextBuilderAutoFixtureExtensions.UseAutoFixture``1(Wolfgang.DbContextBuilderCore.DbContextBuilder{``0})
+  name: UseAutoFixture<T>(DbContextBuilder<T>)
+  href: api/Wolfgang.DbContextBuilderCore.DbContextBuilderAutoFixtureExtensions.html#Wolfgang_DbContextBuilderCore_DbContextBuilderAutoFixtureExtensions_UseAutoFixture__1_Wolfgang_DbContextBuilderCore_DbContextBuilder___0__
+  commentId: M:Wolfgang.DbContextBuilderCore.DbContextBuilderAutoFixtureExtensions.UseAutoFixture``1(Wolfgang.DbContextBuilderCore.DbContextBuilder{``0})
+  name.vb: UseAutoFixture(Of T)(DbContextBuilder(Of T))
+  fullName: Wolfgang.DbContextBuilderCore.DbContextBuilderAutoFixtureExtensions.UseAutoFixture<T>(Wolfgang.DbContextBuilderCore.DbContextBuilder<T>)
+  fullName.vb: Wolfgang.DbContextBuilderCore.DbContextBuilderAutoFixtureExtensions.UseAutoFixture(Of T)(Wolfgang.DbContextBuilderCore.DbContextBuilder(Of T))
+  nameWithType: DbContextBuilderAutoFixtureExtensions.UseAutoFixture<T>(DbContextBuilder<T>)
+  nameWithType.vb: DbContextBuilderAutoFixtureExtensions.UseAutoFixture(Of T)(DbContextBuilder(Of T))
+- uid: Wolfgang.DbContextBuilderCore.DbContextBuilderBogusExtensions
+  name: DbContextBuilderBogusExtensions
+  href: api/Wolfgang.DbContextBuilderCore.DbContextBuilderBogusExtensions.html
+  commentId: T:Wolfgang.DbContextBuilderCore.DbContextBuilderBogusExtensions
+  fullName: Wolfgang.DbContextBuilderCore.DbContextBuilderBogusExtensions
+  nameWithType: DbContextBuilderBogusExtensions
+- uid: Wolfgang.DbContextBuilderCore.DbContextBuilderBogusExtensions.UseBogus*
+  name: UseBogus
+  href: api/Wolfgang.DbContextBuilderCore.DbContextBuilderBogusExtensions.html#Wolfgang_DbContextBuilderCore_DbContextBuilderBogusExtensions_UseBogus_
+  commentId: Overload:Wolfgang.DbContextBuilderCore.DbContextBuilderBogusExtensions.UseBogus
+  isSpec: "True"
+  fullName: Wolfgang.DbContextBuilderCore.DbContextBuilderBogusExtensions.UseBogus
+  nameWithType: DbContextBuilderBogusExtensions.UseBogus
+- uid: Wolfgang.DbContextBuilderCore.DbContextBuilderBogusExtensions.UseBogus``1(Wolfgang.DbContextBuilderCore.DbContextBuilder{``0})
+  name: UseBogus<T>(DbContextBuilder<T>)
+  href: api/Wolfgang.DbContextBuilderCore.DbContextBuilderBogusExtensions.html#Wolfgang_DbContextBuilderCore_DbContextBuilderBogusExtensions_UseBogus__1_Wolfgang_DbContextBuilderCore_DbContextBuilder___0__
+  commentId: M:Wolfgang.DbContextBuilderCore.DbContextBuilderBogusExtensions.UseBogus``1(Wolfgang.DbContextBuilderCore.DbContextBuilder{``0})
+  name.vb: UseBogus(Of T)(DbContextBuilder(Of T))
+  fullName: Wolfgang.DbContextBuilderCore.DbContextBuilderBogusExtensions.UseBogus<T>(Wolfgang.DbContextBuilderCore.DbContextBuilder<T>)
+  fullName.vb: Wolfgang.DbContextBuilderCore.DbContextBuilderBogusExtensions.UseBogus(Of T)(Wolfgang.DbContextBuilderCore.DbContextBuilder(Of T))
+  nameWithType: DbContextBuilderBogusExtensions.UseBogus<T>(DbContextBuilder<T>)
+  nameWithType.vb: DbContextBuilderBogusExtensions.UseBogus(Of T)(DbContextBuilder(Of T))
 - uid: Wolfgang.DbContextBuilderCore.DbContextBuilderSqliteExtensions
   name: DbContextBuilderSqliteExtensions
   href: api/Wolfgang.DbContextBuilderCore.DbContextBuilderSqliteExtensions.html
@@ -474,6 +663,28 @@ references:
   fullName.vb: Wolfgang.DbContextBuilderCore.ICreateDbContext.CreateDbContextAsync(Of TDbContext)(Microsoft.EntityFrameworkCore.DbContextOptionsBuilder(Of TDbContext))
   nameWithType: ICreateDbContext.CreateDbContextAsync<TDbContext>(DbContextOptionsBuilder<TDbContext>)
   nameWithType.vb: ICreateDbContext.CreateDbContextAsync(Of TDbContext)(DbContextOptionsBuilder(Of TDbContext))
+- uid: Wolfgang.DbContextBuilderCore.ICreateRandomEntities
+  name: ICreateRandomEntities
+  href: api/Wolfgang.DbContextBuilderCore.ICreateRandomEntities.html
+  commentId: T:Wolfgang.DbContextBuilderCore.ICreateRandomEntities
+  fullName: Wolfgang.DbContextBuilderCore.ICreateRandomEntities
+  nameWithType: ICreateRandomEntities
+- uid: Wolfgang.DbContextBuilderCore.ICreateRandomEntities.CreateRandomEntities*
+  name: CreateRandomEntities
+  href: api/Wolfgang.DbContextBuilderCore.ICreateRandomEntities.html#Wolfgang_DbContextBuilderCore_ICreateRandomEntities_CreateRandomEntities_
+  commentId: Overload:Wolfgang.DbContextBuilderCore.ICreateRandomEntities.CreateRandomEntities
+  isSpec: "True"
+  fullName: Wolfgang.DbContextBuilderCore.ICreateRandomEntities.CreateRandomEntities
+  nameWithType: ICreateRandomEntities.CreateRandomEntities
+- uid: Wolfgang.DbContextBuilderCore.ICreateRandomEntities.CreateRandomEntities``1(System.Int32)
+  name: CreateRandomEntities<TEntity>(int)
+  href: api/Wolfgang.DbContextBuilderCore.ICreateRandomEntities.html#Wolfgang_DbContextBuilderCore_ICreateRandomEntities_CreateRandomEntities__1_System_Int32_
+  commentId: M:Wolfgang.DbContextBuilderCore.ICreateRandomEntities.CreateRandomEntities``1(System.Int32)
+  name.vb: CreateRandomEntities(Of TEntity)(Integer)
+  fullName: Wolfgang.DbContextBuilderCore.ICreateRandomEntities.CreateRandomEntities<TEntity>(int)
+  fullName.vb: Wolfgang.DbContextBuilderCore.ICreateRandomEntities.CreateRandomEntities(Of TEntity)(Integer)
+  nameWithType: ICreateRandomEntities.CreateRandomEntities<TEntity>(int)
+  nameWithType.vb: ICreateRandomEntities.CreateRandomEntities(Of TEntity)(Integer)
 - uid: Wolfgang.DbContextBuilderCore.ISeedProfile`1
   name: ISeedProfile<T>
   href: api/Wolfgang.DbContextBuilderCore.ISeedProfile-1.html

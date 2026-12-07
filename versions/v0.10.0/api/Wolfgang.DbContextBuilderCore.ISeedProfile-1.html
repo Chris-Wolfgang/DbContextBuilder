@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Interface ISeedProfile&lt;T&gt; | DbContextBuilder </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Interface ISeedProfile&lt;T&gt; | DbContextBuilder ">
+      
+      <meta name="description" content="A reusable, named bundle of seed data that can be applied to any  in a single call via .">
+      <link rel="icon" href="../favicon.svg">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="../toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/Chris-Wolfgang/DbContextBuilder/new/v0.10.0/apiSpec/new?filename=Wolfgang_DbContextBuilderCore_ISeedProfile_1.md&amp;value=---%0Auid%3A%20Wolfgang.DbContextBuilderCore.ISeedProfile%601%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="">
+            
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+
+      <div class="content">
+        <div class="actionbar">
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="Wolfgang.DbContextBuilderCore.ISeedProfile`1">
+
+
+
+  <h1 id="Wolfgang_DbContextBuilderCore_ISeedProfile_1" data-uid="Wolfgang.DbContextBuilderCore.ISeedProfile`1" class="text-break">
+Interface ISeedProfile&lt;T&gt;  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/DbContextBuilder/blob/v0.10.0/src/Wolfgang.DbContextBuilder-Core/ISeedProfile.cs/#L32"><i class="bi bi-code-slash"></i></a>
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">Wolfgang</span>.<a class="xref" href="Wolfgang.DbContextBuilderCore.html">DbContextBuilderCore</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>Wolfgang.DbContextBuilder-Core-EF10.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>A reusable, named bundle of seed data that can be applied to any
+<a class="xref" href="Wolfgang.DbContextBuilderCore.DbContextBuilder-1.html">DbContextBuilder&lt;T&gt;</a> in a single call via
+<a class="xref" href="Wolfgang.DbContextBuilderCore.DbContextBuilder-1.html#Wolfgang_DbContextBuilderCore_DbContextBuilder_1_UseSeedProfile_Wolfgang_DbContextBuilderCore_ISeedProfile__0__">UseSeedProfile(ISeedProfile&lt;T&gt;)</a>.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public interface ISeedProfile&lt;T&gt; where T : DbContext</code></pre>
+  </div>
+
+
+
+  <h4 class="section">Type Parameters</h4>
+  <dl class="parameters">
+    <dt><code>T</code></dt>
+    <dd><p>The <a class="xref" href="https://learn.microsoft.com/dotnet/api/microsoft.entityframeworkcore.dbcontext">DbContext</a> type the profile seeds.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+  <h2 id="Wolfgang_DbContextBuilderCore_ISeedProfile_1_examples">Examples</h2>
+  <pre><code class="lang-csharp">public sealed class StandardCatalogue : ISeedProfile&lt;ShopDbContext&gt;
+{
+    public void Apply(DbContextBuilder&lt;ShopDbContext&gt; builder) =&gt;
+        builder.SeedWith(
+            new Product { Name = "Widget" },
+            new Product { Name = "Gadget" });
+}
+
+await using var context = await new DbContextBuilder&lt;ShopDbContext&gt;()
+    .UseInMemory()
+    .UseSeedProfile(new StandardCatalogue())
+    .BuildAsync();</code></pre>
+
+
+  <h2 id="Wolfgang_DbContextBuilderCore_ISeedProfile_1_remarks">Remarks</h2>
+  <div class="markdown level0 remarks"><p>Seed profiles encapsulate a complete set of seed entities so the same setup can be
+shared across many test classes instead of being re-built in each one. Implement
+<a class="xref" href="Wolfgang.DbContextBuilderCore.ISeedProfile-1.html#Wolfgang_DbContextBuilderCore_ISeedProfile_1_Apply_Wolfgang_DbContextBuilderCore_DbContextBuilder__0__">Apply(DbContextBuilder&lt;T&gt;)</a> to call <code>SeedWith</code> one or more times on the supplied builder.</p>
+</div>
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="Wolfgang_DbContextBuilderCore_ISeedProfile_1_Apply_" data-uid="Wolfgang.DbContextBuilderCore.ISeedProfile`1.Apply*"></a>
+
+  <h3 id="Wolfgang_DbContextBuilderCore_ISeedProfile_1_Apply_Wolfgang_DbContextBuilderCore_DbContextBuilder__0__" data-uid="Wolfgang.DbContextBuilderCore.ISeedProfile`1.Apply(Wolfgang.DbContextBuilderCore.DbContextBuilder{`0})">
+  Apply(DbContextBuilder&lt;T&gt;)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/DbContextBuilder/blob/v0.10.0/src/Wolfgang.DbContextBuilder-Core/ISeedProfile.cs/#L39"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Applies this profile's seed data to <code class="paramref">builder</code>, typically by
+calling <code>SeedWith</code> one or more times.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">void Apply(DbContextBuilder&lt;T&gt; builder)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>builder</code> <a class="xref" href="Wolfgang.DbContextBuilderCore.DbContextBuilder-1.html">DbContextBuilder</a>&lt;T&gt;</dt>
+    <dd><p>The builder to seed.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+          <a href="https://github.com/Chris-Wolfgang/DbContextBuilder/blob/v0.10.0/src/Wolfgang.DbContextBuilder-Core/ISeedProfile.cs/#L32" class="edit-link">Edit this page</a>
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

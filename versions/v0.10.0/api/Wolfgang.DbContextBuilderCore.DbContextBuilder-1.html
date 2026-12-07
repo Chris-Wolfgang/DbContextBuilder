@@ -1,0 +1,991 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class DbContextBuilder&lt;T&gt; | DbContextBuilder </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class DbContextBuilder&lt;T&gt; | DbContextBuilder ">
+      
+      <meta name="description" content="Uses the Builder pattern to create instances of DbContext types seeded with specified data.">
+      <link rel="icon" href="../favicon.svg">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="../toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/Chris-Wolfgang/DbContextBuilder/new/v0.10.0/apiSpec/new?filename=Wolfgang_DbContextBuilderCore_DbContextBuilder_1.md&amp;value=---%0Auid%3A%20Wolfgang.DbContextBuilderCore.DbContextBuilder%601%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="">
+            
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+
+      <div class="content">
+        <div class="actionbar">
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="Wolfgang.DbContextBuilderCore.DbContextBuilder`1">
+
+
+
+  <h1 id="Wolfgang_DbContextBuilderCore_DbContextBuilder_1" data-uid="Wolfgang.DbContextBuilderCore.DbContextBuilder`1" class="text-break">
+Class DbContextBuilder&lt;T&gt;  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/DbContextBuilder/blob/v0.10.0/src/Wolfgang.DbContextBuilder-Core/DbContextBuilder.cs/#L27"><i class="bi bi-code-slash"></i></a>
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">Wolfgang</span>.<a class="xref" href="Wolfgang.DbContextBuilderCore.html">DbContextBuilderCore</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>Wolfgang.DbContextBuilder-Core-EF10.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Uses the Builder pattern to create instances of DbContext types seeded with specified data.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public class DbContextBuilder&lt;T&gt; : IDisposable where T : DbContext</code></pre>
+  </div>
+
+
+
+  <h4 class="section">Type Parameters</h4>
+  <dl class="parameters">
+    <dt><code>T</code></dt>
+    <dd><p>The concrete <a class="xref" href="https://learn.microsoft.com/dotnet/api/microsoft.entityframeworkcore.dbcontext">DbContext</a> type to construct.</p>
+</dd>
+  </dl>
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><span class="xref">DbContextBuilder&lt;T&gt;</span></div>
+    </dd>
+  </dl>
+
+  <dl class="typelist implements">
+    <dt>Implements</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.idisposable">IDisposable</a></div>
+    </dd>
+  </dl>
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">object.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode">object.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone">object.MemberwiseClone()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
+    </div>
+  </dd></dl>
+
+  <dl class="typelist extensionMethods">
+    <dt>Extension Methods</dt>
+    <dd>
+  <div>
+      <a class="xref" href="Wolfgang.DbContextBuilderCore.DbContextBuilderAutoFixtureExtensions.html#Wolfgang_DbContextBuilderCore_DbContextBuilderAutoFixtureExtensions_UseAutoFixture__1_Wolfgang_DbContextBuilderCore_DbContextBuilder___0__">DbContextBuilderAutoFixtureExtensions.UseAutoFixture&lt;T&gt;(DbContextBuilder&lt;T&gt;)</a>
+  </div>
+  <div>
+      <a class="xref" href="Wolfgang.DbContextBuilderCore.DbContextBuilderBogusExtensions.html#Wolfgang_DbContextBuilderCore_DbContextBuilderBogusExtensions_UseBogus__1_Wolfgang_DbContextBuilderCore_DbContextBuilder___0__">DbContextBuilderBogusExtensions.UseBogus&lt;T&gt;(DbContextBuilder&lt;T&gt;)</a>
+  </div>
+  <div>
+      <a class="xref" href="Wolfgang.DbContextBuilderCore.DbContextBuilderSqliteExtensions.html#Wolfgang_DbContextBuilderCore_DbContextBuilderSqliteExtensions_UseSqliteForMsSqlServer__1_Wolfgang_DbContextBuilderCore_DbContextBuilder___0__">DbContextBuilderSqliteExtensions.UseSqliteForMsSqlServer&lt;TDbContext&gt;(DbContextBuilder&lt;TDbContext&gt;)</a>
+  </div>
+  <div>
+      <a class="xref" href="Wolfgang.DbContextBuilderCore.DbContextBuilderSqliteExtensions.html#Wolfgang_DbContextBuilderCore_DbContextBuilderSqliteExtensions_UseSqlite__1_Wolfgang_DbContextBuilderCore_DbContextBuilder___0__">DbContextBuilderSqliteExtensions.UseSqlite&lt;TDbContext&gt;(DbContextBuilder&lt;TDbContext&gt;)</a>
+  </div>
+  </dd></dl>
+
+
+
+  <h2 id="Wolfgang_DbContextBuilderCore_DbContextBuilder_1_remarks">Remarks</h2>
+  <div class="markdown level0 remarks"><p>
+The first <a class="xref" href="Wolfgang.DbContextBuilderCore.DbContextBuilder-1.html#Wolfgang_DbContextBuilderCore_DbContextBuilder_1_BuildAsync">BuildAsync()</a> call creates and seeds the database; later calls return
+another context over the same, already-seeded database. Add all seed data before the first
+<a class="xref" href="Wolfgang.DbContextBuilderCore.DbContextBuilder-1.html#Wolfgang_DbContextBuilderCore_DbContextBuilder_1_BuildAsync">BuildAsync()</a> call. Selecting a provider again (the same or a different one) starts a
+new, empty database that the next <a class="xref" href="Wolfgang.DbContextBuilderCore.DbContextBuilder-1.html#Wolfgang_DbContextBuilderCore_DbContextBuilder_1_BuildAsync">BuildAsync()</a> call seeds again.
+</p>
+<p>
+When using the SQLite provider, the builder holds an open SQLite in-memory connection and
+the EF Core service provider every context shares. Dispose the builder only after all
+<a class="xref" href="https://learn.microsoft.com/dotnet/api/microsoft.entityframeworkcore.dbcontext">DbContext</a> instances returned by <a class="xref" href="Wolfgang.DbContextBuilderCore.DbContextBuilder-1.html#Wolfgang_DbContextBuilderCore_DbContextBuilder_1_BuildAsync">BuildAsync()</a> are no longer in use,
+as disposing the builder closes the shared connection and destroys the in-memory database.
+</p>
+</div>
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="Wolfgang_DbContextBuilderCore_DbContextBuilder_1_BuildAsync_" data-uid="Wolfgang.DbContextBuilderCore.DbContextBuilder`1.BuildAsync*"></a>
+
+  <h3 id="Wolfgang_DbContextBuilderCore_DbContextBuilder_1_BuildAsync" data-uid="Wolfgang.DbContextBuilderCore.DbContextBuilder`1.BuildAsync">
+  BuildAsync()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/DbContextBuilder/blob/v0.10.0/src/Wolfgang.DbContextBuilder-Core/DbContextBuilder.cs/#L804"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates a new instance of <code class="typeparamref">T</code> seeded with the specified data.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Task&lt;T&gt; BuildAsync()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;T&gt;</dt>
+    <dd><p>A new instance of <code class="typeparamref">T</code>.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="Wolfgang_DbContextBuilderCore_DbContextBuilder_1_BuildAsync_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>The first call creates the database and saves the seed data. Later calls return a new
+context over the same database without seeding it again.</p>
+</div>
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.objectdisposedexception">ObjectDisposedException</a></dt>
+    <dd><p>The builder has been disposed.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.invalidoperationexception">InvalidOperationException</a></dt>
+    <dd><p>The database could not be created for the configured
+provider; EF Core's failure is the <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.exception.innerexception">InnerException</a>. Or a randomly-seeded type has a <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a> or <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int16">short</a>
+primary key with no unused value left for one of its rows.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="Wolfgang_DbContextBuilderCore_DbContextBuilder_1_Dispose_" data-uid="Wolfgang.DbContextBuilderCore.DbContextBuilder`1.Dispose*"></a>
+
+  <h3 id="Wolfgang_DbContextBuilderCore_DbContextBuilder_1_Dispose" data-uid="Wolfgang.DbContextBuilderCore.DbContextBuilder`1.Dispose">
+  Dispose()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/DbContextBuilder/blob/v0.10.0/src/Wolfgang.DbContextBuilder-Core/DbContextBuilder.cs/#L901"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Disposes the underlying database context creator and the EF Core service provider the
+builder's contexts share, releasing any held resources (e.g., the SQLite in-memory connection).</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Dispose()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Wolfgang_DbContextBuilderCore_DbContextBuilder_1_Dispose_" data-uid="Wolfgang.DbContextBuilderCore.DbContextBuilder`1.Dispose*"></a>
+
+  <h3 id="Wolfgang_DbContextBuilderCore_DbContextBuilder_1_Dispose_System_Boolean_" data-uid="Wolfgang.DbContextBuilderCore.DbContextBuilder`1.Dispose(System.Boolean)">
+  Dispose(bool)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/DbContextBuilder/blob/v0.10.0/src/Wolfgang.DbContextBuilder-Core/DbContextBuilder.cs/#L915"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Releases the context creator and the EF Core service provider the builder holds. A derived
+class that adds resources overrides this and calls the base implementation.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected virtual void Dispose(bool disposing)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>disposing</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd><p><a href="https://learn.microsoft.com/dotnet/csharp/language-reference/builtin-types/bool">true</a> when called from <a class="xref" href="Wolfgang.DbContextBuilderCore.DbContextBuilder-1.html#Wolfgang_DbContextBuilderCore_DbContextBuilder_1_Dispose">Dispose()</a>;
+<a href="https://learn.microsoft.com/dotnet/csharp/language-reference/builtin-types/bool">false</a> from a finalizer, when only unmanaged resources may be released.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="Wolfgang_DbContextBuilderCore_DbContextBuilder_1_SeedWithRandom_" data-uid="Wolfgang.DbContextBuilderCore.DbContextBuilder`1.SeedWithRandom*"></a>
+
+  <h3 id="Wolfgang_DbContextBuilderCore_DbContextBuilder_1_SeedWithRandom__1_System_Int32_" data-uid="Wolfgang.DbContextBuilderCore.DbContextBuilder`1.SeedWithRandom``1(System.Int32)">
+  SeedWithRandom&lt;TEntity&gt;(int)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/DbContextBuilder/blob/v0.10.0/src/Wolfgang.DbContextBuilder-Core/DbContextBuilder.cs/#L439"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Populates the specified DbSet with random entities of type TEntity.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public DbContextBuilder&lt;T&gt; SeedWithRandom&lt;TEntity&gt;(int count) where TEntity : class</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>count</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>The number of items to create</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Wolfgang.DbContextBuilderCore.DbContextBuilder-1.html">DbContextBuilder</a>&lt;T&gt;</dt>
+    <dd><p>The builder, for chaining.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Type Parameters</h4>
+  <dl class="parameters">
+    <dt><code>TEntity</code></dt>
+    <dd><p>The type of entity to create</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+  <h4 class="section" id="Wolfgang_DbContextBuilderCore_DbContextBuilder_1_SeedWithRandom__1_System_Int32__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Foreign keys on the generated entities are reconciled against the model when the
+context is built: a required FK is wired to a seeded principal of its type (so seed the
+principals too), and an optional FK with no seeded principal is set to <code>null</code>. The
+FK values on a randomly-seeded entity are therefore not the raw random values produced
+by the creator. Entities added via <code>SeedWith</code> are never reconciled.
+A single-property integer primary key is kept unique across all seeded entities of the
+type: a random key that collides with another (random or <code>SeedWith</code>) key is replaced
+with the lowest unused value. A key that a <code>SeedWith</code> entity sets is never changed. A
+key left unset (at the property's sentinel, 0 unless configured otherwise) on a key EF
+generates is assigned the lowest unused value instead, by either method, as EF would have
+generated one for it.</p>
+</div>
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.objectdisposedexception">ObjectDisposedException</a></dt>
+    <dd><p>The builder has been disposed.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.invalidoperationexception">InvalidOperationException</a></dt>
+    <dd><p>No random-entity provider is configured (call <code>UseAutoFixture()</code>, <code>UseBogus()</code> or <a class="xref" href="Wolfgang.DbContextBuilderCore.DbContextBuilder-1.html#Wolfgang_DbContextBuilderCore_DbContextBuilder_1_UseCustomRandomEntityCreator_Wolfgang_DbContextBuilderCore_ICreateRandomEntities_">UseCustomRandomEntityCreator(ICreateRandomEntities)</a> first), or a previous <a class="xref" href="Wolfgang.DbContextBuilderCore.DbContextBuilder-1.html#Wolfgang_DbContextBuilderCore_DbContextBuilder_1_BuildAsync">BuildAsync()</a> call has already created and seeded the database.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentoutofrangeexception">ArgumentOutOfRangeException</a></dt>
+    <dd><p>count is less than 1</p>
+</dd>
+  </dl>
+
+
+
+  <a id="Wolfgang_DbContextBuilderCore_DbContextBuilder_1_SeedWithRandom_" data-uid="Wolfgang.DbContextBuilderCore.DbContextBuilder`1.SeedWithRandom*"></a>
+
+  <h3 id="Wolfgang_DbContextBuilderCore_DbContextBuilder_1_SeedWithRandom__1_System_Int32_System_Func___0_System_Int32___0__" data-uid="Wolfgang.DbContextBuilderCore.DbContextBuilder`1.SeedWithRandom``1(System.Int32,System.Func{``0,System.Int32,``0})">
+  SeedWithRandom&lt;TEntity&gt;(int, Func&lt;TEntity, int, TEntity&gt;)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/DbContextBuilder/blob/v0.10.0/src/Wolfgang.DbContextBuilder-Core/DbContextBuilder.cs/#L504"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Populates the specified DbSet with random entities of type TEntity.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public DbContextBuilder&lt;T&gt; SeedWithRandom&lt;TEntity&gt;(int count, Func&lt;TEntity, int, TEntity&gt; func) where TEntity : class</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>count</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>The number of items to create</p>
+</dd>
+    <dt><code>func</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.func-3">Func</a>&lt;TEntity, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>, TEntity&gt;</dt>
+    <dd><p>A function that takes a TEntity and the index number of the entity and returns an updated TEntity</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Wolfgang.DbContextBuilderCore.DbContextBuilder-1.html">DbContextBuilder</a>&lt;T&gt;</dt>
+    <dd><p>The builder, for chaining.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Type Parameters</h4>
+  <dl class="parameters">
+    <dt><code>TEntity</code></dt>
+    <dd><p>The type of entity to create</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+  <h4 class="section" id="Wolfgang_DbContextBuilderCore_DbContextBuilder_1_SeedWithRandom__1_System_Int32_System_Func___0_System_Int32___0___remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Foreign keys on the generated entities are reconciled against the model when the
+context is built: a required FK is wired to a seeded principal of its type (so seed the
+principals too), and an optional FK with no seeded principal is set to <code>null</code>. The
+FK values on a randomly-seeded entity are therefore not the raw random values produced
+by the creator. Entities added via <code>SeedWith</code> are never reconciled.
+A single-property integer primary key is kept unique across all seeded entities of the
+type: a random key that collides with another (random or <code>SeedWith</code>) key is replaced
+with the lowest unused value. A key that a <code>SeedWith</code> entity sets is never changed. A
+key left unset (at the property's sentinel, 0 unless configured otherwise) on a key EF
+generates is assigned the lowest unused value instead, by either method, as EF would have
+generated one for it.</p>
+</div>
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.objectdisposedexception">ObjectDisposedException</a></dt>
+    <dd><p>The builder has been disposed.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.invalidoperationexception">InvalidOperationException</a></dt>
+    <dd><p>No random-entity provider is configured (call <code>UseAutoFixture()</code>, <code>UseBogus()</code> or <a class="xref" href="Wolfgang.DbContextBuilderCore.DbContextBuilder-1.html#Wolfgang_DbContextBuilderCore_DbContextBuilder_1_UseCustomRandomEntityCreator_Wolfgang_DbContextBuilderCore_ICreateRandomEntities_">UseCustomRandomEntityCreator(ICreateRandomEntities)</a> first), or a previous <a class="xref" href="Wolfgang.DbContextBuilderCore.DbContextBuilder-1.html#Wolfgang_DbContextBuilderCore_DbContextBuilder_1_BuildAsync">BuildAsync()</a> call has already created and seeded the database.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentoutofrangeexception">ArgumentOutOfRangeException</a></dt>
+    <dd><p>count is less than 1</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentnullexception">ArgumentNullException</a></dt>
+    <dd><p><code class="paramref">func</code> is null.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="Wolfgang_DbContextBuilderCore_DbContextBuilder_1_SeedWithRandom_" data-uid="Wolfgang.DbContextBuilderCore.DbContextBuilder`1.SeedWithRandom*"></a>
+
+  <h3 id="Wolfgang_DbContextBuilderCore_DbContextBuilder_1_SeedWithRandom__1_System_Int32_System_Func___0___0__" data-uid="Wolfgang.DbContextBuilderCore.DbContextBuilder`1.SeedWithRandom``1(System.Int32,System.Func{``0,``0})">
+  SeedWithRandom&lt;TEntity&gt;(int, Func&lt;TEntity, TEntity&gt;)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/DbContextBuilder/blob/v0.10.0/src/Wolfgang.DbContextBuilder-Core/DbContextBuilder.cs/#L470"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Populates the specified DbSet with random entities of type TEntity.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public DbContextBuilder&lt;T&gt; SeedWithRandom&lt;TEntity&gt;(int count, Func&lt;TEntity, TEntity&gt; func) where TEntity : class</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>count</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>The number of items to create</p>
+</dd>
+    <dt><code>func</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.func-2">Func</a>&lt;TEntity, TEntity&gt;</dt>
+    <dd><p>A function that takes a TEntity and returns an updated TEntity</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Wolfgang.DbContextBuilderCore.DbContextBuilder-1.html">DbContextBuilder</a>&lt;T&gt;</dt>
+    <dd><p>The builder, for chaining.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Type Parameters</h4>
+  <dl class="parameters">
+    <dt><code>TEntity</code></dt>
+    <dd><p>The type of entity to create</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+  <h4 class="section" id="Wolfgang_DbContextBuilderCore_DbContextBuilder_1_SeedWithRandom__1_System_Int32_System_Func___0___0___remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Foreign keys on the generated entities are reconciled against the model when the
+context is built: a required FK is wired to a seeded principal of its type (so seed the
+principals too), and an optional FK with no seeded principal is set to <code>null</code>. The
+FK values on a randomly-seeded entity are therefore not the raw random values produced
+by the creator. Entities added via <code>SeedWith</code> are never reconciled.
+A single-property integer primary key is kept unique across all seeded entities of the
+type: a random key that collides with another (random or <code>SeedWith</code>) key is replaced
+with the lowest unused value. A key that a <code>SeedWith</code> entity sets is never changed. A
+key left unset (at the property's sentinel, 0 unless configured otherwise) on a key EF
+generates is assigned the lowest unused value instead, by either method, as EF would have
+generated one for it.</p>
+</div>
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.objectdisposedexception">ObjectDisposedException</a></dt>
+    <dd><p>The builder has been disposed.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.invalidoperationexception">InvalidOperationException</a></dt>
+    <dd><p>No random-entity provider is configured (call <code>UseAutoFixture()</code>, <code>UseBogus()</code> or <a class="xref" href="Wolfgang.DbContextBuilderCore.DbContextBuilder-1.html#Wolfgang_DbContextBuilderCore_DbContextBuilder_1_UseCustomRandomEntityCreator_Wolfgang_DbContextBuilderCore_ICreateRandomEntities_">UseCustomRandomEntityCreator(ICreateRandomEntities)</a> first), or a previous <a class="xref" href="Wolfgang.DbContextBuilderCore.DbContextBuilder-1.html#Wolfgang_DbContextBuilderCore_DbContextBuilder_1_BuildAsync">BuildAsync()</a> call has already created and seeded the database.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentoutofrangeexception">ArgumentOutOfRangeException</a></dt>
+    <dd><p>count is less than 1</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentnullexception">ArgumentNullException</a></dt>
+    <dd><p><code class="paramref">func</code> is null.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="Wolfgang_DbContextBuilderCore_DbContextBuilder_1_SeedWith_" data-uid="Wolfgang.DbContextBuilderCore.DbContextBuilder`1.SeedWith*"></a>
+
+  <h3 id="Wolfgang_DbContextBuilderCore_DbContextBuilder_1_SeedWith__1_System_Collections_Generic_IEnumerable___0__" data-uid="Wolfgang.DbContextBuilderCore.DbContextBuilder`1.SeedWith``1(System.Collections.Generic.IEnumerable{``0})">
+  SeedWith&lt;TEntity&gt;(IEnumerable&lt;TEntity&gt;)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/DbContextBuilder/blob/v0.10.0/src/Wolfgang.DbContextBuilder-Core/DbContextBuilder.cs/#L260"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Populates the specified DbSet with the provided entities.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public DbContextBuilder&lt;T&gt; SeedWith&lt;TEntity&gt;(IEnumerable&lt;TEntity&gt; entities) where TEntity : class</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>entities</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1">IEnumerable</a>&lt;TEntity&gt;</dt>
+    <dd><p>The entities to populate the database with.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Wolfgang.DbContextBuilderCore.DbContextBuilder-1.html">DbContextBuilder</a>&lt;T&gt;</dt>
+    <dd><p>The builder, for chaining.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Type Parameters</h4>
+  <dl class="parameters">
+    <dt><code>TEntity</code></dt>
+    <dd><p>The type of the entities to seed.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+  <h4 class="section" id="Wolfgang_DbContextBuilderCore_DbContextBuilder_1_SeedWith__1_System_Collections_Generic_IEnumerable___0___remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Insertion order across distinct entity types is not guaranteed — the builder
+accumulates seeds in a single list and EF's <code>SaveChangesAsync</code> orders the
+inserts by FK dependency, not by the order <code>SeedWith</code> calls were made. For
+scenarios where the order of two same-type rows matters (e.g. identity-generated
+keys), pass them in the desired order within a single <code>SeedWith</code> call.
+Inheritance mapping (TPH / TPT / TPC) is supported via <code>entity.GetType()</code>;
+the runtime type determines which DbSet receives the row.</p>
+</div>
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentnullexception">ArgumentNullException</a></dt>
+    <dd><p>entities is null</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentexception">ArgumentException</a></dt>
+    <dd><p>entities contains a null item</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentexception">ArgumentException</a></dt>
+    <dd><p>entities contains a string</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.objectdisposedexception">ObjectDisposedException</a></dt>
+    <dd><p>The builder has been disposed.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.invalidoperationexception">InvalidOperationException</a></dt>
+    <dd><p>A previous <a class="xref" href="Wolfgang.DbContextBuilderCore.DbContextBuilder-1.html#Wolfgang_DbContextBuilderCore_DbContextBuilder_1_BuildAsync">BuildAsync()</a> call has already created and seeded the database.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="Wolfgang_DbContextBuilderCore_DbContextBuilder_1_SeedWith_" data-uid="Wolfgang.DbContextBuilderCore.DbContextBuilder`1.SeedWith*"></a>
+
+  <h3 id="Wolfgang_DbContextBuilderCore_DbContextBuilder_1_SeedWith__1___0_" data-uid="Wolfgang.DbContextBuilderCore.DbContextBuilder`1.SeedWith``1(``0)">
+  SeedWith&lt;TEntity&gt;(TEntity)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/DbContextBuilder/blob/v0.10.0/src/Wolfgang.DbContextBuilder-Core/DbContextBuilder.cs/#L326"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Populates the specified DbSet with a single entity. Equivalent to calling the
+<code>params</code>-array overload with one element, but avoids the per-call allocation
+of a one-element array — useful in tests that seed many single rows.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public DbContextBuilder&lt;T&gt; SeedWith&lt;TEntity&gt;(TEntity entity) where TEntity : class</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>entity</code> <span class="xref">TEntity</span></dt>
+    <dd><p>The entity, or sequence of entities, to populate the database with.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Wolfgang.DbContextBuilderCore.DbContextBuilder-1.html">DbContextBuilder</a>&lt;T&gt;</dt>
+    <dd><p>The builder, for chaining.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Type Parameters</h4>
+  <dl class="parameters">
+    <dt><code>TEntity</code></dt>
+    <dd><p>The type of the entity to seed.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+  <h4 class="section" id="Wolfgang_DbContextBuilderCore_DbContextBuilder_1_SeedWith__1___0__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>A <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List&lt;T&gt;</a> or array argument binds to this overload, not to
+<a class="xref" href="Wolfgang.DbContextBuilderCore.DbContextBuilder-1.html#Wolfgang_DbContextBuilderCore_DbContextBuilder_1_SeedWith__1_System_Collections_Generic_IEnumerable___0__">SeedWith&lt;TEntity&gt;(IEnumerable&lt;TEntity&gt;)</a>, because <code class="typeparamref">TEntity</code>
+is inferred as the collection type. When <code class="paramref">entity</code> is a sequence of
+objects, each of its items is seeded instead of the sequence itself.</p>
+</div>
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentnullexception">ArgumentNullException</a></dt>
+    <dd><p><code class="paramref">entity</code> is null.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentexception">ArgumentException</a></dt>
+    <dd><p><code class="paramref">entity</code> is a <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a> instance (matches the
+<code>params</code> overload's rejection regardless of how <code class="typeparamref">TEntity</code> was inferred), or
+<code class="paramref">entity</code> is a sequence that contains a null or a <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a> item.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.objectdisposedexception">ObjectDisposedException</a></dt>
+    <dd><p>The builder has been disposed.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.invalidoperationexception">InvalidOperationException</a></dt>
+    <dd><p>A previous <a class="xref" href="Wolfgang.DbContextBuilderCore.DbContextBuilder-1.html#Wolfgang_DbContextBuilderCore_DbContextBuilder_1_BuildAsync">BuildAsync()</a> call has already created and seeded the database.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="Wolfgang_DbContextBuilderCore_DbContextBuilder_1_SeedWith_" data-uid="Wolfgang.DbContextBuilderCore.DbContextBuilder`1.SeedWith*"></a>
+
+  <h3 id="Wolfgang_DbContextBuilderCore_DbContextBuilder_1_SeedWith__1___0___" data-uid="Wolfgang.DbContextBuilderCore.DbContextBuilder`1.SeedWith``1(``0[])">
+  SeedWith&lt;TEntity&gt;(params TEntity[])
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/DbContextBuilder/blob/v0.10.0/src/Wolfgang.DbContextBuilder-Core/DbContextBuilder.cs/#L293"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Populates the specified DbSet with the provided entities.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public DbContextBuilder&lt;T&gt; SeedWith&lt;TEntity&gt;(params TEntity[] entities) where TEntity : class</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>entities</code> TEntity[]</dt>
+    <dd><p>The entities to populate the database with.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Wolfgang.DbContextBuilderCore.DbContextBuilder-1.html">DbContextBuilder</a>&lt;T&gt;</dt>
+    <dd><p>The builder, for chaining.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Type Parameters</h4>
+  <dl class="parameters">
+    <dt><code>TEntity</code></dt>
+    <dd><p>The type of the entities to seed.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentnullexception">ArgumentNullException</a></dt>
+    <dd><p>entities is null</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentexception">ArgumentException</a></dt>
+    <dd><p>entities contains a null item</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentexception">ArgumentException</a></dt>
+    <dd><p>entities contains a string</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.objectdisposedexception">ObjectDisposedException</a></dt>
+    <dd><p>The builder has been disposed.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.invalidoperationexception">InvalidOperationException</a></dt>
+    <dd><p>A previous <a class="xref" href="Wolfgang.DbContextBuilderCore.DbContextBuilder-1.html#Wolfgang_DbContextBuilderCore_DbContextBuilder_1_BuildAsync">BuildAsync()</a> call has already created and seeded the database.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="Wolfgang_DbContextBuilderCore_DbContextBuilder_1_UseCustomRandomEntityCreator_" data-uid="Wolfgang.DbContextBuilderCore.DbContextBuilder`1.UseCustomRandomEntityCreator*"></a>
+
+  <h3 id="Wolfgang_DbContextBuilderCore_DbContextBuilder_1_UseCustomRandomEntityCreator_Wolfgang_DbContextBuilderCore_ICreateRandomEntities_" data-uid="Wolfgang.DbContextBuilderCore.DbContextBuilder`1.UseCustomRandomEntityCreator(Wolfgang.DbContextBuilderCore.ICreateRandomEntities)">
+  UseCustomRandomEntityCreator(ICreateRandomEntities)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/DbContextBuilder/blob/v0.10.0/src/Wolfgang.DbContextBuilder-Core/DbContextBuilder.cs/#L163"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Allows the user to specify their own implementation of ICreateRandomEntities
+for creating random entities.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public DbContextBuilder&lt;T&gt; UseCustomRandomEntityCreator(ICreateRandomEntities creator)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>creator</code> <a class="xref" href="Wolfgang.DbContextBuilderCore.ICreateRandomEntities.html">ICreateRandomEntities</a></dt>
+    <dd><p>The creator to use.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Wolfgang.DbContextBuilderCore.DbContextBuilder-1.html">DbContextBuilder</a>&lt;T&gt;</dt>
+    <dd><p>The builder, for chaining.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentnullexception">ArgumentNullException</a></dt>
+    <dd><p><code class="paramref">creator</code> is null.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.objectdisposedexception">ObjectDisposedException</a></dt>
+    <dd><p>The builder has been disposed.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="Wolfgang_DbContextBuilderCore_DbContextBuilder_1_UseDbContextOptionsBuilder_" data-uid="Wolfgang.DbContextBuilderCore.DbContextBuilder`1.UseDbContextOptionsBuilder*"></a>
+
+  <h3 id="Wolfgang_DbContextBuilderCore_DbContextBuilder_1_UseDbContextOptionsBuilder_Microsoft_EntityFrameworkCore_DbContextOptionsBuilder__0__" data-uid="Wolfgang.DbContextBuilderCore.DbContextBuilder`1.UseDbContextOptionsBuilder(Microsoft.EntityFrameworkCore.DbContextOptionsBuilder{`0})">
+  UseDbContextOptionsBuilder(DbContextOptionsBuilder&lt;T&gt;)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/DbContextBuilder/blob/v0.10.0/src/Wolfgang.DbContextBuilder-Core/DbContextBuilder.cs/#L181"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Specifies a specific <a class="xref" href="https://learn.microsoft.com/dotnet/api/microsoft.entityframeworkcore.dbcontextoptionsbuilder-1">DbContextOptionsBuilder&lt;TContext&gt;</a> instance to use when creating the DbContext.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public DbContextBuilder&lt;T&gt; UseDbContextOptionsBuilder(DbContextOptionsBuilder&lt;T&gt; dbContextOptionsBuilder)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>dbContextOptionsBuilder</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/microsoft.entityframeworkcore.dbcontextoptionsbuilder-1">DbContextOptionsBuilder</a>&lt;T&gt;</dt>
+    <dd><p>The options builder to use when creating the DbContext.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Wolfgang.DbContextBuilderCore.DbContextBuilder-1.html">DbContextBuilder</a>&lt;T&gt;</dt>
+    <dd><p>The builder, for chaining.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentnullexception">ArgumentNullException</a></dt>
+    <dd><p><code class="paramref">dbContextOptionsBuilder</code> is null.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.objectdisposedexception">ObjectDisposedException</a></dt>
+    <dd><p>The builder has been disposed.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="Wolfgang_DbContextBuilderCore_DbContextBuilder_1_UseDiagnosticOutput_" data-uid="Wolfgang.DbContextBuilderCore.DbContextBuilder`1.UseDiagnosticOutput*"></a>
+
+  <h3 id="Wolfgang_DbContextBuilderCore_DbContextBuilder_1_UseDiagnosticOutput_System_Action_System_String__" data-uid="Wolfgang.DbContextBuilderCore.DbContextBuilder`1.UseDiagnosticOutput(System.Action{System.String})">
+  UseDiagnosticOutput(Action&lt;string&gt;)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/DbContextBuilder/blob/v0.10.0/src/Wolfgang.DbContextBuilder-Core/DbContextBuilder.cs/#L227"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Routes diagnostic output to <code class="paramref">writeLine</code>: EF Core logs (including the
+generated SQL) produced while creating and seeding the database, plus a one-line summary
+of how many entity rows were seeded. Pass your test framework's output sink — for example
+<code>UseDiagnosticOutput(testOutputHelper.WriteLine)</code> in xUnit — so the seeded context is
+visible in the test log when an assertion fails.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public DbContextBuilder&lt;T&gt; UseDiagnosticOutput(Action&lt;string&gt; writeLine)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>writeLine</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.action-1">Action</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd><p>Receives each diagnostic line.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Wolfgang.DbContextBuilderCore.DbContextBuilder-1.html">DbContextBuilder</a>&lt;T&gt;</dt>
+    <dd><p>The builder, for chaining.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentnullexception">ArgumentNullException</a></dt>
+    <dd><p><code class="paramref">writeLine</code> is null.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.objectdisposedexception">ObjectDisposedException</a></dt>
+    <dd><p>The builder has been disposed.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="Wolfgang_DbContextBuilderCore_DbContextBuilder_1_UseInMemory_" data-uid="Wolfgang.DbContextBuilderCore.DbContextBuilder`1.UseInMemory*"></a>
+
+  <h3 id="Wolfgang_DbContextBuilderCore_DbContextBuilder_1_UseInMemory" data-uid="Wolfgang.DbContextBuilderCore.DbContextBuilder`1.UseInMemory">
+  UseInMemory()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/DbContextBuilder/blob/v0.10.0/src/Wolfgang.DbContextBuilder-Core/DbContextBuilder.cs/#L88"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Instructs the builder to use InMemory as the database provider.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public DbContextBuilder&lt;T&gt; UseInMemory()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Wolfgang.DbContextBuilderCore.DbContextBuilder-1.html">DbContextBuilder</a>&lt;T&gt;</dt>
+    <dd><p>The builder, for chaining.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="Wolfgang_DbContextBuilderCore_DbContextBuilder_1_UseInMemory_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Provider selection is last-write-wins — calling <a class="xref" href="Wolfgang.DbContextBuilderCore.DbContextBuilder-1.html#Wolfgang_DbContextBuilderCore_DbContextBuilder_1_UseInMemory">UseInMemory()</a> after a
+previous call to either <a class="xref" href="Wolfgang.DbContextBuilderCore.DbContextBuilder-1.html#Wolfgang_DbContextBuilderCore_DbContextBuilder_1_UseInMemory">UseInMemory()</a> or a SQLite extension overrides
+the earlier choice, including the EF Core services and model customizer the SQLite
+extension registered. Choose one provider per builder.</p>
+</div>
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.objectdisposedexception">ObjectDisposedException</a></dt>
+    <dd><p>The builder has been disposed.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="Wolfgang_DbContextBuilderCore_DbContextBuilder_1_UseSeedProfile_" data-uid="Wolfgang.DbContextBuilderCore.DbContextBuilder`1.UseSeedProfile*"></a>
+
+  <h3 id="Wolfgang_DbContextBuilderCore_DbContextBuilder_1_UseSeedProfile_Wolfgang_DbContextBuilderCore_ISeedProfile__0__" data-uid="Wolfgang.DbContextBuilderCore.DbContextBuilder`1.UseSeedProfile(Wolfgang.DbContextBuilderCore.ISeedProfile{`0})">
+  UseSeedProfile(ISeedProfile&lt;T&gt;)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chris-Wolfgang/DbContextBuilder/blob/v0.10.0/src/Wolfgang.DbContextBuilder-Core/DbContextBuilder.cs/#L203"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Applies a reusable <a class="xref" href="Wolfgang.DbContextBuilderCore.ISeedProfile-1.html">ISeedProfile&lt;T&gt;</a> to this builder. Profiles bundle
+a complete set of seed data so the same setup can be shared across many tests with
+a single call. Multiple profiles can be applied; their seed data accumulates.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public DbContextBuilder&lt;T&gt; UseSeedProfile(ISeedProfile&lt;T&gt; profile)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>profile</code> <a class="xref" href="Wolfgang.DbContextBuilderCore.ISeedProfile-1.html">ISeedProfile</a>&lt;T&gt;</dt>
+    <dd><p>The seed profile to apply.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="Wolfgang.DbContextBuilderCore.DbContextBuilder-1.html">DbContextBuilder</a>&lt;T&gt;</dt>
+    <dd><p>The builder, for chaining.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentnullexception">ArgumentNullException</a></dt>
+    <dd><p><code class="paramref">profile</code> is null.</p>
+</dd>
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.objectdisposedexception">ObjectDisposedException</a></dt>
+    <dd><p>The builder has been disposed.</p>
+</dd>
+  </dl>
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+          <a href="https://github.com/Chris-Wolfgang/DbContextBuilder/blob/v0.10.0/src/Wolfgang.DbContextBuilder-Core/DbContextBuilder.cs/#L27" class="edit-link">Edit this page</a>
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

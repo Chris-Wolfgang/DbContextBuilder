@@ -69,6 +69,76 @@
     },
     {
       "type": "ManagedReference",
+      "source_relative_path": "api/Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.IgnoreVirtualMembers.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.IgnoreVirtualMembers.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.IgnoreVirtualMembers",
+      "Summary": "<p sourcefile=\"api/Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.IgnoreVirtualMembers.yml\" sourcestartlinenumber=\"1\">An AutoFixture <xref href=\"AutoFixture.Kernel.ISpecimenBuilder\" data-throw-if-not-resolved=\"false\"></xref> that returns <code>null</code> for virtual\nproperties (so navigation members are not populated) and defers all other requests.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.IgnoreVirtualMembersCustomization.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.IgnoreVirtualMembersCustomization.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.IgnoreVirtualMembersCustomization",
+      "Summary": "<p sourcefile=\"api/Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.IgnoreVirtualMembersCustomization.yml\" sourcestartlinenumber=\"1\">An AutoFixture <xref href=\"AutoFixture.ICustomization\" data-throw-if-not-resolved=\"false\"></xref> that registers <xref href=\"Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.IgnoreVirtualMembers\" data-throw-if-not-resolved=\"false\"></xref>\nso that virtual (navigation) properties are left unset. Applying it more than once is a\nno-op.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.NoCircularReferencesCustomization.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.NoCircularReferencesCustomization.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.NoCircularReferencesCustomization",
+      "Summary": "<p sourcefile=\"api/Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.NoCircularReferencesCustomization.yml\" sourcestartlinenumber=\"1\">An AutoFixture <xref href=\"AutoFixture.ICustomization\" data-throw-if-not-resolved=\"false\"></xref> that swaps the default\n<xref href=\"AutoFixture.ThrowingRecursionBehavior\" data-throw-if-not-resolved=\"false\"></xref> for <xref href=\"AutoFixture.OmitOnRecursionBehavior\" data-throw-if-not-resolved=\"false\"></xref> so that\ncircular object graphs are truncated rather than throwing. Applying it more than once is a\nno-op.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator",
+      "Summary": "<p sourcefile=\"api/Wolfgang.DbContextBuilderCore.AutoFixtureRandomEntityCreator.yml\" sourcestartlinenumber=\"1\">An <xref href=\"Wolfgang.DbContextBuilderCore.ICreateRandomEntities\" data-throw-if-not-resolved=\"false\"></xref> implementation backed by\n<a href=\"https://github.com/AutoFixture/AutoFixture\">AutoFixture</a>. It populates the\nproperties of an entity with random values. The parameterless constructor also omits virtual\n(navigation) members and breaks circular references, so seeding does not pull in object graphs.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Wolfgang.DbContextBuilderCore.BogusRandomEntityCreator.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Wolfgang.DbContextBuilderCore.BogusRandomEntityCreator.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Wolfgang.DbContextBuilderCore.BogusRandomEntityCreator",
+      "Summary": "<p sourcefile=\"api/Wolfgang.DbContextBuilderCore.BogusRandomEntityCreator.yml\" sourcestartlinenumber=\"1\">An <xref href=\"Wolfgang.DbContextBuilderCore.ICreateRandomEntities\" data-throw-if-not-resolved=\"false\"></xref> implementation backed by\n<a href=\"https://github.com/bchavez/Bogus\">Bogus</a>. It auto-populates the common\nscalar property types of an entity with realistic-looking fake values, leaving navigation\nand other reference-type properties unset (so seeding does not pull in object graphs).</p>\n"
+    },
+    {
+      "type": "ManagedReference",
       "source_relative_path": "api/Wolfgang.DbContextBuilderCore.DbContextBuilder-1.yml",
       "output": {
         ".html": {
@@ -80,6 +150,34 @@
       "IsMRef": true,
       "Title": "Wolfgang.DbContextBuilderCore.DbContextBuilder<T>",
       "Summary": "<p sourcefile=\"api/Wolfgang.DbContextBuilderCore.DbContextBuilder-1.yml\" sourcestartlinenumber=\"1\">Uses the Builder pattern to create instances of DbContext types seeded with specified data.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Wolfgang.DbContextBuilderCore.DbContextBuilderAutoFixtureExtensions.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Wolfgang.DbContextBuilderCore.DbContextBuilderAutoFixtureExtensions.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Wolfgang.DbContextBuilderCore.DbContextBuilderAutoFixtureExtensions",
+      "Summary": "<p sourcefile=\"api/Wolfgang.DbContextBuilderCore.DbContextBuilderAutoFixtureExtensions.yml\" sourcestartlinenumber=\"1\">Extension methods that wire AutoFixture-backed random entity creation\ninto <xref href=\"Wolfgang.DbContextBuilderCore.DbContextBuilder%601\" data-throw-if-not-resolved=\"false\"></xref>.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Wolfgang.DbContextBuilderCore.DbContextBuilderBogusExtensions.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Wolfgang.DbContextBuilderCore.DbContextBuilderBogusExtensions.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Wolfgang.DbContextBuilderCore.DbContextBuilderBogusExtensions",
+      "Summary": "<p sourcefile=\"api/Wolfgang.DbContextBuilderCore.DbContextBuilderBogusExtensions.yml\" sourcestartlinenumber=\"1\">Extension methods that wire Bogus-backed random entity creation\ninto <xref href=\"Wolfgang.DbContextBuilderCore.DbContextBuilder%601\" data-throw-if-not-resolved=\"false\"></xref>.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -108,6 +206,20 @@
       "IsMRef": true,
       "Title": "Wolfgang.DbContextBuilderCore.ICreateDbContext",
       "Summary": "<p sourcefile=\"api/Wolfgang.DbContextBuilderCore.ICreateDbContext.yml\" sourcestartlinenumber=\"1\">Defines the contract for creating instances of <xref href=\"Microsoft.EntityFrameworkCore.DbContext\" data-throw-if-not-resolved=\"false\"></xref>.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Wolfgang.DbContextBuilderCore.ICreateRandomEntities.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Wolfgang.DbContextBuilderCore.ICreateRandomEntities.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Wolfgang.DbContextBuilderCore.ICreateRandomEntities",
+      "Summary": "<p sourcefile=\"api/Wolfgang.DbContextBuilderCore.ICreateRandomEntities.yml\" sourcestartlinenumber=\"1\">Provides an API to create random entities for seeding databases.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -149,7 +261,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "Wolfgang.DbContextBuilderCore.SqliteModelCustomizer",
-      "Summary": "<p sourcefile=\"api/Wolfgang.DbContextBuilderCore.SqliteModelCustomizer.yml\" sourcestartlinenumber=\"1\">Overrides the default model creation process in the DbContext{T} with configurations suitable for SQLite.</p>\n"
+      "Summary": "<p sourcefile=\"api/Wolfgang.DbContextBuilderCore.SqliteModelCustomizer.yml\" sourcestartlinenumber=\"1\">Overrides the default model creation process of a <xref href=\"Microsoft.EntityFrameworkCore.DbContext\" data-throw-if-not-resolved=\"false\"></xref> with configurations suitable for SQLite.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -257,6 +369,16 @@
       "output": {
         "resource": {
           "relative_path": "logo.svg"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "public/main.js",
+      "output": {
+        "resource": {
+          "relative_path": "public/main.js"
         }
       },
       "version": ""
