@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795965958077,
+  "lastUpdate": 1796615312386,
   "repoUrl": "https://github.com/Chris-Wolfgang/DbContextBuilder",
   "entries": {
     "BenchmarkDotNet": [
@@ -3492,6 +3492,120 @@ window.BENCHMARK_DATA = {
             "value": 3579360.1640625,
             "unit": "ns",
             "range": "± 63336.84167902615"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "210299580+Chris-Wolfgang@users.noreply.github.com",
+            "name": "Chris Wolfgang",
+            "username": "Chris-Wolfgang"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "a9bdfac48027bfdd37f2a028e55aa67a90b5c19d",
+          "message": "test(stryker): mark the equivalent mutants in the #834 survivor list as ignored (#836)\n\nEach annotation is a 'Stryker disable once <mutator> : <reason>' on the\nmutated line. The sentinel reservation (EnsureUniqueRandomPrimaryKeys)\nand the SqliteModelCustomizer null guard are equivalent only on the\nEF Core 6 build, so their annotation sits under #if and the EF Core 8+\nbuilds keep (and kill) those mutants. Two inline comments restated in the\nmethod summary are dropped to keep EnsureUniqueRandomPrimaryKeys within\nMA0051's 60-line limit.\n\nRefs #834\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-06T22:46:02-05:00",
+          "tree_id": "e06a0d43bf1ad62517cb8104f8974a7706704fd3",
+          "url": "https://github.com/Chris-Wolfgang/DbContextBuilder/commit/a9bdfac48027bfdd37f2a028e55aa67a90b5c19d"
+        },
+        "date": 1796615310799,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "Wolfgang.DbContextBuilderCore.Benchmarks.BuildAsyncBenchmarks.InMemory_NoSeed(SeedCount: 1)",
+            "value": 19112.577473958332,
+            "unit": "ns",
+            "range": "± 176.80135592031272"
+          },
+          {
+            "name": "Wolfgang.DbContextBuilderCore.Benchmarks.BuildAsyncBenchmarks.InMemory_SeedWith(SeedCount: 1)",
+            "value": 26515.460001627605,
+            "unit": "ns",
+            "range": "± 1284.8851374551425"
+          },
+          {
+            "name": "Wolfgang.DbContextBuilderCore.Benchmarks.BuildAsyncBenchmarks.InMemory_SeedWithRandom(SeedCount: 1)",
+            "value": 99037.79134114583,
+            "unit": "ns",
+            "range": "± 24408.081789819338"
+          },
+          {
+            "name": "Wolfgang.DbContextBuilderCore.Benchmarks.BuildAsyncBenchmarks.Sqlite_SeedWith(SeedCount: 1)",
+            "value": 7272856.98046875,
+            "unit": "ns",
+            "range": "± 277253.81224785495"
+          },
+          {
+            "name": "Wolfgang.DbContextBuilderCore.Benchmarks.BuildAsyncBenchmarks.InMemory_SeedWithRandom_ForeignKeys(SeedCount: 1)",
+            "value": 187111.79654947916,
+            "unit": "ns",
+            "range": "± 28195.190418216414"
+          },
+          {
+            "name": "Wolfgang.DbContextBuilderCore.Benchmarks.BuildAsyncBenchmarks.InMemory_NoSeed(SeedCount: 10)",
+            "value": 19742.167846679688,
+            "unit": "ns",
+            "range": "± 1213.567410270492"
+          },
+          {
+            "name": "Wolfgang.DbContextBuilderCore.Benchmarks.BuildAsyncBenchmarks.InMemory_SeedWith(SeedCount: 10)",
+            "value": 49759.738118489586,
+            "unit": "ns",
+            "range": "± 4475.642189955846"
+          },
+          {
+            "name": "Wolfgang.DbContextBuilderCore.Benchmarks.BuildAsyncBenchmarks.InMemory_SeedWithRandom(SeedCount: 10)",
+            "value": 209730.71842447916,
+            "unit": "ns",
+            "range": "± 24363.96166325017"
+          },
+          {
+            "name": "Wolfgang.DbContextBuilderCore.Benchmarks.BuildAsyncBenchmarks.Sqlite_SeedWith(SeedCount: 10)",
+            "value": 7067441.399739583,
+            "unit": "ns",
+            "range": "± 577554.2239931888"
+          },
+          {
+            "name": "Wolfgang.DbContextBuilderCore.Benchmarks.BuildAsyncBenchmarks.InMemory_SeedWithRandom_ForeignKeys(SeedCount: 10)",
+            "value": 424872.6321614583,
+            "unit": "ns",
+            "range": "± 41341.114167136715"
+          },
+          {
+            "name": "Wolfgang.DbContextBuilderCore.Benchmarks.BuildAsyncBenchmarks.InMemory_NoSeed(SeedCount: 100)",
+            "value": 18925.656677246094,
+            "unit": "ns",
+            "range": "± 359.33440369338825"
+          },
+          {
+            "name": "Wolfgang.DbContextBuilderCore.Benchmarks.BuildAsyncBenchmarks.InMemory_SeedWith(SeedCount: 100)",
+            "value": 183164.53914388022,
+            "unit": "ns",
+            "range": "± 5685.3725853311"
+          },
+          {
+            "name": "Wolfgang.DbContextBuilderCore.Benchmarks.BuildAsyncBenchmarks.InMemory_SeedWithRandom(SeedCount: 100)",
+            "value": 1438039.875,
+            "unit": "ns",
+            "range": "± 58894.037158049214"
+          },
+          {
+            "name": "Wolfgang.DbContextBuilderCore.Benchmarks.BuildAsyncBenchmarks.Sqlite_SeedWith(SeedCount: 100)",
+            "value": 12378794.859375,
+            "unit": "ns",
+            "range": "± 409193.4031569748"
+          },
+          {
+            "name": "Wolfgang.DbContextBuilderCore.Benchmarks.BuildAsyncBenchmarks.InMemory_SeedWithRandom_ForeignKeys(SeedCount: 100)",
+            "value": 2762490.25,
+            "unit": "ns",
+            "range": "± 107006.72866957235"
           }
         ]
       }
