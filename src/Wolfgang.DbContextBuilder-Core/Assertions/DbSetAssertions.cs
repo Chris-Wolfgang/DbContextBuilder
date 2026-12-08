@@ -114,6 +114,7 @@ public sealed class DbSetAssertions<TEntity>
     /// <exception cref="ArgumentNullException"><paramref name="predicate"/> is null.</exception>
     public async Task<DbSetAssertions<TEntity>> Contain(Expression<Func<TEntity, bool>> predicate)
     {
+        // Stryker disable once Statement : equivalent mutant. Without this guard, EF's AnyAsync throws the same ArgumentNullException (parameter "predicate") for a null predicate.
         ArgumentNullException.ThrowIfNull(predicate);
 
         var matched = await _query.AnyAsync(predicate).ConfigureAwait(false);
@@ -144,6 +145,7 @@ public sealed class DbSetAssertions<TEntity>
     /// <exception cref="ArgumentNullException"><paramref name="predicate"/> is null.</exception>
     public async Task<DbSetAssertions<TEntity>> NotContain(Expression<Func<TEntity, bool>> predicate)
     {
+        // Stryker disable once Statement : equivalent mutant. Without this guard, EF's AnyAsync throws the same ArgumentNullException (parameter "predicate") for a null predicate.
         ArgumentNullException.ThrowIfNull(predicate);
 
         // AnyAsync short-circuits on the first match; only run the full Count on the

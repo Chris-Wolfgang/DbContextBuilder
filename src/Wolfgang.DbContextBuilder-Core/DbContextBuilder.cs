@@ -529,6 +529,7 @@ public class DbContextBuilder<T> : IDisposable where T : DbContext
     private DbContextBuilder<T> AddRandomlySeeded<TEntity>(IEnumerable<TEntity> entities)
         where TEntity : class
     {
+        // Stryker disable once NullCoalescing : equivalent mutant. Copying a sequence that is already a list yields the same entities in the same order; the cast only skips that copy.
         var materialized = entities as IReadOnlyList<TEntity> ?? entities.ToList();
         _seedData.AddRange(materialized);
         foreach (var entity in materialized)
@@ -584,13 +585,14 @@ public class DbContextBuilder<T> : IDisposable where T : DbContext
             long? sentinel = entities.Key.ValueGenerated == ValueGenerated.Never ? null : ReadSentinel(entities.Key);
             bool IsUnset(object entity) => ReadKey(keyProperty, entity) == sentinel;
 
-            // Keys given via SeedWith are fixed; random keys yield to them.
             var used = entities
                 .Where(entity => !_randomlySeeded.Contains(entity) && !IsUnset(entity))
                 .Select(entity => ReadKey(keyProperty, entity))
                 .ToHashSet();
 
-            // Never hand out the sentinel: EF would treat that key as unset and generate over it.
+#if EF_CORE_6 || EF_CORE_7
+            // Stryker disable once Statement,Block : the sentinel is never handed out (see the summary), but before EF Core 8 the sentinel is always 0 and candidates start at 1, so reserving it cannot change the result. EF Core 8+ builds keep this mutant (HasSentinel(1) tests kill it).
+#endif
             if (sentinel is { } reserved)
             {
                 used.Add(reserved);
@@ -680,6 +682,7 @@ public class DbContextBuilder<T> : IDisposable where T : DbContext
     /// <param name="context">A context whose model is used to resolve the relationships.</param>
     private void ReconcileRandomForeignKeys(DbContext context)
     {
+        // Stryker disable once Statement,Block : equivalent mutants. With no randomly-seeded entity the rest of the method changes nothing; the early return only skips that work.
         if (_randomlySeeded.Count == 0)
         {
             return;

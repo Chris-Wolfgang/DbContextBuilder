@@ -23,12 +23,6 @@
 		<IsTestProject>false</IsTestProject>
 	</PropertyGroup>
 	<PropertyGroup>
-		<!-- First release of this package: there is no published version to compare against yet, so
-		     package validation runs without a baseline (Version.props sets one for the others).
-		     Drop this override in the post-release baseline bump once it is on nuget.org. -->
-		<PackageValidationBaselineVersion></PackageValidationBaselineVersion>
-	</PropertyGroup>
-	<PropertyGroup>
 		<DefineConstants>$(DefineConstants);EF_CORE_11;EF_CORE_6_OR_GREATER;EF_CORE_7_OR_GREATER;EF_CORE_8_OR_GREATER;EF_CORE_9_OR_GREATER;EF_CORE_10_OR_GREATER;EF_CORE_11_OR_GREATER</DefineConstants>
 	</PropertyGroup>
 	<ItemGroup>

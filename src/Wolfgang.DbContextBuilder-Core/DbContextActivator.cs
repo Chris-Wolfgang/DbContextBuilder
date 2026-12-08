@@ -54,6 +54,7 @@ internal static class DbContextActivator<TDbContext>
             return options => (TDbContext)Activator.CreateInstance(type, options)!;
         }
 
+        // Stryker disable once String : the expression parameter's name is never read; the compiled delegate behaves the same with any name.
         var optionsParam = Expression.Parameter(typeof(DbContextOptions<TDbContext>), "options");
         var newExpr = Expression.New(ctor, optionsParam);
         return Expression.Lambda<Func<DbContextOptions<TDbContext>, TDbContext>>(newExpr, optionsParam).Compile();

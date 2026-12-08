@@ -12,6 +12,42 @@ sections keep their original Keep a Changelog headings.
 
 ## [Unreleased]
 
+## [0.10.0] - 2026-12-07
+
+### Added
+
+- New package `Wolfgang.DbContextBuilder-Core-EF11`: the same API as the other `-Core-EF*` packages, for projects on EF Core 11 (`net11.0`; EF Core, InMemory and Sqlite pinned to `[11.0.0,12.0.0)`). `-Core-EF10` stays on EF Core 10. (#821)
+- The `Wolfgang.DbContextBuilder.Abstractions`, `.AutoFixture` and `.Bogus` packages now ship a `net11.0` build (the AutoFixture and Bogus `net11.0` builds bind to the EF Core 11 package, `Wolfgang.DbContextBuilder-Core-EF11`). (#809)
+
+### Fixed
+
+- The AutoFixture random-entity creators (`Wolfgang.DbContextBuilder.AutoFixture` and `-EF6`) now populate a non-virtual property that implements an interface member (for example `IAuditable.CreatedAt`); the compiler emits those as virtual final, and the creators skipped them as navigations. (#650)
+- `BuildAsync()` can be called more than once on one builder: the first call creates and seeds the database, later calls return another context over it instead of re-seeding (which failed on a duplicate key), and the EF Core service provider is built once and disposed with the builder. Seeding methods called after the database was seeded now throw `InvalidOperationException`. (#647)
+- Every configuration method on a disposed `DbContextBuilder<T>` (`UseInMemory`, `UseSqlite`, `SeedWith`, `SeedWithRandom` and the other `Use*` methods) now throws `ObjectDisposedException`, as `BuildAsync` already did, instead of accepting state, or opening a SQLite connection that is never released. (#646)
+- The exception messages for a database that cannot be created now give current advice: the EF Core builder points at `UseDiagnosticOutput(...)` for capturing EF Core's log, and the EF6 builder no longer suggests a missing `(DbConnection, bool)` constructor, a case that throws `MissingMethodException` before that message can occur. (#651)
+- The classic EF6 `DbContextBuilder<T>` seeds the database only on the first `Build()`/`BuildAsync()` call: later builds on the same builder return another context over the already-seeded database instead of inserting the seed data again, and the `SeedWith*` methods throw `InvalidOperationException` after the first build (selecting the provider again with `UseEffort()` starts a new, empty database), matching the EF Core builder. (#748)
+- The `-Core-EF6`..`-Core-EF10` and `-EF6` packages no longer ship the icon images under `content/` and `contentFiles/` (they were copied into consuming projects), no package asks for license acceptance on install (all are MIT), and the libraries no longer reference `coverlet.collector` or embed a Win32 icon. (#657)
+- `SeedWithRandom` now wires a required foreign key whose principal is an inheritance base type (TPH/TPT) to a seeded instance of a derived type; it used to match principals by exact runtime type only and leave the key random. (#649)
+- `SeedWith(params)` and `SeedWith(IEnumerable<T>)` now reject a nested sequence that contains a null or a string with `ArgumentException`, like the single-entity overload already did, on both the EF Core and EF6 builders; and when a randomly-seeded `byte` or `short` primary key runs out of unused values, `BuildAsync` throws an `InvalidOperationException` that names the entity and key instead of a bare `OverflowException`. (#749)
+- `SeedWith(entity)` given a sequence that contains a null item (for example `SeedWith(new List<Product> { p, null })`) now throws `ArgumentException` at seed time, as the `params` overload does, instead of failing later inside EF Core with an unhelpful `ArgumentNullException`. Applies to the EF Core and EF6 builders. (#648)
+- `UseInMemory()` called after `UseSqlite()` or `UseSqliteForMsSqlServer()` now builds a working InMemory context instead of failing, because the SQLite services the earlier call registered are dropped. (#646)
+
+### Documentation
+
+- XML documentation fixes: the duplicate `ObjectDisposedException` tags on `UseSqlite`/`UseSqliteForMsSqlServer` are gone, the three `SeedWithRandom` overloads share one remarks block, the EF6 and provider packages describe their fluent return value as "The builder, for chaining." like the EF Core builder, and the builder remarks say that selecting a provider again (the same or a different one) starts a new, empty database. (#653)
+
+### Internal
+
+- `BogusRandomEntityCreator` builds its `Faker<TEntity>` once per entity type and reuses it, instead of registering the twelve type rules on every `CreateRandomEntities` call. (#790)
+- Random seeding resolves EF model metadata once per entity type instead of once per seeded row, and `AutoFixtureRandomEntityCreator(Fixture)` no longer allocates a `Fixture` it discards. A benchmark covers seeding random rows with foreign keys. (#655)
+- The `-Core-EF6` to `-Core-EF10` packages now carry a description that names their EF Core major version and providers, the redundant per-project `CheckEolTargetFramework` overrides are gone (so the .NET end-of-life notice reaches the net8.0+ builds again), and a new `scripts/compile-link-parity.ps1` checks that every EF Core wrapper links all of the shared source files. (#754)
+- The `tests/Wolfgang.DbContextBuilder-Core-EF{7,8,9,10}.Tests.Unit` folders are renamed to `tests/Wolfgang.DbContextBuilder-Core.Tests.Unit-EF{7,8,9,10}`, so each folder matches the project and assembly name inside it. (#758)
+- Seeding internals do less repeated work: foreign-key reconciliation resolves the candidate principals once per principal type instead of per foreign key per row, and the EF6 builder shares one validation loop between its `SeedWith` overloads and one count guard between its `SeedWithRandom` overloads. (#750)
+- Simplified the random-seeding and EF6 build internals (shared helpers, no side effects inside a LINQ predicate); no behaviour change. (#654)
+- The package version, `AssemblyVersion` pin and PackageValidation baseline now live once in `src/Version.props`, which every src project imports, instead of in each csproj. (#693)
+- Mark the equivalent mutants Stryker reported as survivors in the Core source as ignored, with the reason on each line. (#836)
+- The net8.0, net9.0 and net10.0 test slots now use xunit.runner.visualstudio 3.0.1. The net6.0/net7.0 and .NET Framework test slots stay on 2.8.2, capped below 3.0.0, because runner 3.x drops those frameworks. (#757)
+
 ## [0.9.0] - 2026-10-09
 
 ### Breaking changes
@@ -366,7 +402,8 @@ No public API change vs `0.3.3`.
 - Support for Entity Framework 6 (classic) on .NET Framework 4.6.2--4.8.1
 - `Wolfgang.DbContextBuilder-EF6` package for Entity Framework 6
 
-[Unreleased]: https://github.com/Chris-Wolfgang/DbContextBuilder/compare/v0.9.0...HEAD
+[Unreleased]: https://github.com/Chris-Wolfgang/DbContextBuilder/compare/v0.10.0...HEAD
+[0.10.0]: https://github.com/Chris-Wolfgang/DbContextBuilder/compare/v0.9.0...v0.10.0
 [0.9.0]: https://github.com/Chris-Wolfgang/DbContextBuilder/compare/v0.8.1...v0.9.0
 [0.8.1]: https://github.com/Chris-Wolfgang/DbContextBuilder/compare/v0.8.0...v0.8.1
 [0.8.0]: https://github.com/Chris-Wolfgang/DbContextBuilder/compare/v0.7.0...v0.8.0
