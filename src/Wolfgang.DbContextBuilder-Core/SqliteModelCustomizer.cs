@@ -111,6 +111,9 @@ public class SqliteModelCustomizer : ModelCustomizer
     public SqliteModelCustomizer(ModelCustomizerDependencies dependencies)
         : base(dependencies)
     {
+#if EF_CORE_6
+        // Stryker disable once Statement : on EF Core 6 the base ModelCustomizer constructor already throws ArgumentNullException (parameter "dependencies") for null. Newer EF builds keep this mutant (the null-ctor test kills it there).
+#endif
         ArgumentNullException.ThrowIfNull(dependencies);
 
         _overrideTableRenaming = t =>
