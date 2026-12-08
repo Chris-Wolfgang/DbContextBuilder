@@ -89,6 +89,7 @@ public static class DbContextBuilderSqliteExtensions
         // (Microsoft.EntityFrameworkCore.Sqlite.Infrastructure.Internal) — the typeof
         // check on it is deliberate for the reason above, so EF1001 is expected here.
 #pragma warning disable EF1001 // Internal EF Core API usage
+        // Stryker disable once Equality,Logical : equivalent mutants. AddEntityFrameworkSqlite only TryAdds, so a second call adds no descriptor (UseSqlite_when_Sqlite_already_selected_swaps_model_customizer_without_adding_services), and only UseSqlite writes to the internal ServiceCollection, so no other IDatabaseProvider can be present.
         if (!builder.ServiceCollection.Any
             (
                 sd => sd.ServiceType == typeof(IDatabaseProvider) &&
