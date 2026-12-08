@@ -175,6 +175,7 @@ public sealed class DbSetAssertions<TEntity>
     /// <exception cref="OperationCanceledException"><paramref name="cancellationToken"/> was canceled.</exception>
     public async Task<DbSetAssertions<TEntity>> Contain(Expression<Func<TEntity, bool>> predicate, CancellationToken cancellationToken)
     {
+        // Stryker disable once Statement : equivalent mutant. Without this guard, EF's AnyAsync throws the same ArgumentNullException (parameter "predicate") for a null predicate.
         ArgumentNullException.ThrowIfNull(predicate);
 
         var matched = await _query.AnyAsync(predicate, cancellationToken).ConfigureAwait(false);
@@ -222,6 +223,7 @@ public sealed class DbSetAssertions<TEntity>
     /// <exception cref="OperationCanceledException"><paramref name="cancellationToken"/> was canceled.</exception>
     public async Task<DbSetAssertions<TEntity>> NotContain(Expression<Func<TEntity, bool>> predicate, CancellationToken cancellationToken)
     {
+        // Stryker disable once Statement : equivalent mutant. Without this guard, EF's AnyAsync throws the same ArgumentNullException (parameter "predicate") for a null predicate.
         ArgumentNullException.ThrowIfNull(predicate);
 
         // AnyAsync short-circuits on the first match; only run the full Count on the
