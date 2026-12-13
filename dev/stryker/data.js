@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796539875750,
+  "lastUpdate": 1797144782154,
   "repoUrl": "https://github.com/Chris-Wolfgang/DbContextBuilder",
   "entries": {
     "Mutation score": [
@@ -404,6 +404,33 @@ window.BENCHMARK_DATA = {
           {
             "name": "Mutation score",
             "value": 97.36,
+            "unit": "%"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Chris Wolfgang",
+            "username": "Chris-Wolfgang",
+            "email": "210299580+Chris-Wolfgang@users.noreply.github.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "a3c6a3a7487ffe2c41149e805ef958f0252b43a9",
+          "message": "docs: say the .NET 11 SDK is a build requirement, not a consumer TFM limit (#840)\n\nSame rewording as ETL-SqlBulkCopy#745 (d6b4714).\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "timestamp": "2026-12-10T01:50:38Z",
+          "url": "https://github.com/Chris-Wolfgang/DbContextBuilder/commit/a3c6a3a7487ffe2c41149e805ef958f0252b43a9"
+        },
+        "date": 1797144780416,
+        "tool": "customBiggerIsBetter",
+        "benches": [
+          {
+            "name": "Mutation score",
+            "value": 100,
             "unit": "%"
           }
         ]
